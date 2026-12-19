@@ -1,6 +1,11 @@
 # Polybyte
 
-A standalone Python tokenizer and a reproducible experiment on multilingual text. Polybyte keeps combining marks with letters, learns a byte vocabulary with Hugging Face Tokenizers, then uses a trie and dynamic programming to find a shortest segmentation within each text chunk. It preserves whitespace, casing and Unicode. IDs belong to the specific trained model.
+## `polybyte` — multilingual-bpe-tokenizer
+
+> **Why the name *Polybyte*?**
+> **Poly-** stands for **polyglot** (multilingual modeling across 6–10 languages and diverse scripts including Devanagari, Bengali, Tamil, Telugu, Arabic, Chinese, and Japanese) and **poly-path** shortest-path dynamic programming segmentation. **-byte** stands for a lossless, reversible **UTF-8 byte** alphabet (`256` mandatory base tokens) with zero unknown-token collapse.
+
+A standalone Python tokenizer and a reproducible benchmark suite on multilingual text. Polybyte keeps combining marks with letters, learns a byte vocabulary with Hugging Face Tokenizers, then uses a trie and dynamic programming to find a shortest segmentation within each text chunk. It preserves whitespace, casing and Unicode. IDs belong to the specific trained model.
 
 ## GPU pruning by token savings (Experiment 06)
 
