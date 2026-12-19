@@ -77,7 +77,7 @@ class Codec:
             if kind == "wordpiece":
                 pieces = [s.removeprefix(PREFIX) for s in pieces]
         self.pieces = pieces
-        if kind == "polybyte":
+        if kind in ("polybyte", "hybrid"):
             self.root = {}
             for idx, word in enumerate(pieces):
                 node = self.root
@@ -109,7 +109,7 @@ class Codec:
         result = []
         parts = (
             [part for part, _ in BYTE.pre_tokenize_str(text)]
-            if self.kind == "phrase"
+            if self.kind in ("phrase", "hybrid")
             else chunks([text], self.kind in ("marked", "polybyte"))
         )
         for part in parts:
