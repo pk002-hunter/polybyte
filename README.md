@@ -2,7 +2,11 @@
 
 A standalone Python tokenizer and a reproducible experiment on multilingual text. Polybyte keeps combining marks with letters, learns a byte vocabulary with Hugging Face Tokenizers, then uses a trie and dynamic programming to find a shortest segmentation within each text chunk. It preserves whitespace, casing and Unicode. IDs belong to the specific trained model.
 
-## Did it reach 15%?
+## Follow-up on fresh datasets
+
+[Adaptive allocation](ADAPTIVE.md) averaged 5.04% fewer tokens than BPE and 7.67% fewer than byte WordPiece on FLORES-200 and Tatoeba. Script weighting alone was essentially tied with unweighted gradual pruning. [See the external benchmark](adaptive/REPORT.md).
+
+## Did the original UD experiment reach 15%?
 
 **No on the primary metric.** Across six equally weighted treebanks, Polybyte used **7.08% fewer tokens than byte BPE** and **10.36% fewer than byte WordPiece**. Pooling tokens gives 15.71% and 17.28% respectively. Pooling weights languages by their baseline token volume.
 

@@ -1,0 +1,45 @@
+{
+  "winner": "gradual0.5",
+  "control": "gradual0",
+  "dev_gain": {
+    "direct0": 7.102581821082687,
+    "direct0.5": 6.969327935958891,
+    "direct1": 6.110634254215741,
+    "direct1.5": 4.497102335934178,
+    "gradual0": 7.379721211265478,
+    "gradual0.5": 7.50091891491611,
+    "gradual1": 6.882906720623061,
+    "gradual1.5": 6.078582605083249
+  },
+  "train_bpe_tokens": {
+    "Latin": 243790,
+    "Devanagari": 204251,
+    "Arabic": 170864,
+    "Han": 110809,
+    "Japanese": 96332
+  },
+  "slots": {
+    "adaptive": {
+      "Japanese": 1195,
+      "Han": 1682,
+      "Latin": 2005,
+      "Arabic": 2025,
+      "Devanagari": 1029
+    },
+    "unweighted": {
+      "Latin": 2349,
+      "Japanese": 917,
+      "Han": 1472,
+      "Devanagari": 1144,
+      "Arabic": 2054
+    }
+  },
+  "hashes": {
+    "bpe": "b331b5dc53fe825525c9693efc13638a6c89ab6c1c988812ed2a8ba5f957336f",
+    "wordpiece": "318583b3e15415ee12ad0ecd60e1d713793e67e848f09bdb011a35216a0c84b1",
+    "marked": "7cf83edfd7f68850b5de76640740cbc8b861e88f17e91fd548d44370acfc1ca3",
+    "dp2": "3e775f5f45148ca2291f3de672380f76a47ce91fa2cdc330f7cf84676b7e1e2a",
+    "adaptive": "555a7e5717626f0ef350f562082039925ac8a70a6a2d9ec087339285fd4ac2a2",
+    "unweighted": "d304a366917e8bbf5ca4e3c13d1e6980fb3969701a1f9dd3ac3e4c0e75fce015"
+  }
+}

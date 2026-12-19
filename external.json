@@ -1,0 +1,50 @@
+{
+  "flores-en_ewt": {
+    "url": "https://huggingface.co/datasets/DGME/FLORES-200/resolve/8a8758a392e429432f6e95fcac1445550a4d3ccd/devtest/eng_Latn.devtest",
+    "sha256": "612e9fbe87997617c0fa8fa8929654a4f49b728d96738112c2b86ef6a1d78d88"
+  },
+  "tatoeba-en_ewt": {
+    "url": "https://raw.githubusercontent.com/facebookresearch/LASER/main/data/tatoeba/v1/tatoeba.hin-eng.eng",
+    "sha256": "adfce2269a55dbac69b25c0f4f6eb89e0f9383165485925a2e042e61b9480562"
+  },
+  "flores-hi_hdtb": {
+    "url": "https://huggingface.co/datasets/DGME/FLORES-200/resolve/8a8758a392e429432f6e95fcac1445550a4d3ccd/devtest/hin_Deva.devtest",
+    "sha256": "5f5fd39acadca29fb044a0398e81869e48f37de979df086f2fad4a7d1fd2d015"
+  },
+  "tatoeba-hi_hdtb": {
+    "url": "https://raw.githubusercontent.com/facebookresearch/LASER/main/data/tatoeba/v1/tatoeba.hin-eng.hin",
+    "sha256": "15e4fb0a394be4438319f1d6955d1aea226e2a8c5ad38798b23b76ae43d742ed"
+  },
+  "flores-ar_padt": {
+    "url": "https://huggingface.co/datasets/DGME/FLORES-200/resolve/8a8758a392e429432f6e95fcac1445550a4d3ccd/devtest/arb_Arab.devtest",
+    "sha256": "ff09a52e63884e9b5bb1083780b58f37d3d14acb0c58c6b1f1f2544ecea12ff8"
+  },
+  "tatoeba-ar_padt": {
+    "url": "https://raw.githubusercontent.com/facebookresearch/LASER/main/data/tatoeba/v1/tatoeba.ara-eng.ara",
+    "sha256": "e67a0ae072b79cd9e8eb09f166c3bc0b23488d39f5720f2ee0a8350ae17b719f"
+  },
+  "flores-zh_gsd": {
+    "url": "https://huggingface.co/datasets/DGME/FLORES-200/resolve/8a8758a392e429432f6e95fcac1445550a4d3ccd/devtest/zho_Hans.devtest",
+    "sha256": "b30158b1b76f7cee08530d8127a9769f4512597c7eefe97ae1ccf630d5b6e7fd"
+  },
+  "tatoeba-zh_gsd": {
+    "url": "https://raw.githubusercontent.com/facebookresearch/LASER/main/data/tatoeba/v1/tatoeba.cmn-eng.cmn",
+    "sha256": "965d033966fcd186c89741ad49ab4b0a0b2bbd33e02666635ff3b2be23c1ac1f"
+  },
+  "flores-es_ancora": {
+    "url": "https://huggingface.co/datasets/DGME/FLORES-200/resolve/8a8758a392e429432f6e95fcac1445550a4d3ccd/devtest/spa_Latn.devtest",
+    "sha256": "40fcb836b49b0a461a14c00b8bce1f03113f8d2668132af424e74b2421d18ce9"
+  },
+  "tatoeba-es_ancora": {
+    "url": "https://raw.githubusercontent.com/facebookresearch/LASER/main/data/tatoeba/v1/tatoeba.spa-eng.spa",
+    "sha256": "f9628cea40481e8251f0999718bd893cff0f261752f5e526b3bc20284e2ca018"
+  },
+  "flores-ja_gsd": {
+    "url": "https://huggingface.co/datasets/DGME/FLORES-200/resolve/8a8758a392e429432f6e95fcac1445550a4d3ccd/devtest/jpn_Jpan.devtest",
+    "sha256": "36b8e392ae9404a20e8448c731d16d957ac1b94588d97fb691128ae706b63606"
+  },
+  "tatoeba-ja_gsd": {
+    "url": "https://raw.githubusercontent.com/facebookresearch/LASER/main/data/tatoeba/v1/tatoeba.jpn-eng.jpn",
+    "sha256": "56040bd6949170a631039d9f8f4c6440db8761b0065c9686feba55c99a320d46"
+  }
+}
