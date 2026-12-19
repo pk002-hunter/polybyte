@@ -2,6 +2,10 @@
 
 A standalone Python tokenizer and a reproducible experiment on multilingual text. Polybyte keeps combining marks with letters, learns a byte vocabulary with Hugging Face Tokenizers, then uses a trie and dynamic programming to find a shortest segmentation within each text chunk. It preserves whitespace, casing and Unicode. IDs belong to the specific trained model.
 
+## Three-method experiment
+
+[The factorial study](FACTORIAL.md) tests morphology, Unigram and cross-word learning alone and in every combination on Belebele questions and MASSIVE utterances. Cross-word BPE led the new variants with 5.14% fewer tokens than BPE and 8.81% fewer than byte WordPiece. [Full results](factorial/REPORT.md).
+
 ## Follow-up on fresh datasets
 
 [Adaptive allocation](ADAPTIVE.md) averaged 5.04% fewer tokens than BPE and 7.67% fewer than byte WordPiece on FLORES-200 and Tatoeba. Script weighting alone was essentially tied with unweighted gradual pruning. [See the external benchmark](adaptive/REPORT.md).

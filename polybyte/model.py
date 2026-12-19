@@ -107,7 +107,12 @@ class Codec:
 
     def encode(self, text):
         result = []
-        for part in chunks([text], self.kind in ("marked", "polybyte")):
+        parts = (
+            [part for part, _ in BYTE.pre_tokenize_str(text)]
+            if self.kind == "phrase"
+            else chunks([text], self.kind in ("marked", "polybyte"))
+        )
+        for part in parts:
             if self.backend is None:
                 result.extend(self.shortest(part))
             else:

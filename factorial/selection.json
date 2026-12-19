@@ -1,0 +1,62 @@
+{
+  "selected": "P",
+  "split_types": 15208,
+  "dev": {
+    "M": {
+      "seconds_including_dev": 3.0313062999994145,
+      "multiword_candidates": 0,
+      "bpe": 4.344208949390049,
+      "wordpiece": 7.546291014087359
+    },
+    "U": {
+      "seconds_including_dev": 12.971915400001308,
+      "multiword_candidates": 0,
+      "bpe": 0.2573298692855497,
+      "wordpiece": 3.569718777612929
+    },
+    "P": {
+      "seconds_including_dev": 3.210858999998891,
+      "multiword_candidates": 836,
+      "bpe": 8.068777502959644,
+      "wordpiece": 11.181746936735749
+    },
+    "MU": {
+      "seconds_including_dev": 10.09927769999922,
+      "multiword_candidates": 0,
+      "bpe": -2.9822018575714315,
+      "wordpiece": 0.35328163141495894
+    },
+    "MP": {
+      "seconds_including_dev": 3.421886200001609,
+      "multiword_candidates": 1130,
+      "bpe": 6.478186511977002,
+      "wordpiece": 9.60740355789832
+    },
+    "UP": {
+      "seconds_including_dev": 45.68823799999882,
+      "multiword_candidates": 1639,
+      "bpe": 6.1460814466756215,
+      "wordpiece": 9.362484324226761
+    },
+    "MUP": {
+      "seconds_including_dev": 38.91422230000171,
+      "multiword_candidates": 1678,
+      "bpe": 5.579831534900315,
+      "wordpiece": 8.795910169716814
+    }
+  },
+  "hashes": {
+    "bpe": "b331b5dc53fe825525c9693efc13638a6c89ab6c1c988812ed2a8ba5f957336f",
+    "wordpiece": "318583b3e15415ee12ad0ecd60e1d713793e67e848f09bdb011a35216a0c84b1",
+    "marked": "7cf83edfd7f68850b5de76640740cbc8b861e88f17e91fd548d44370acfc1ca3",
+    "unweighted": "d304a366917e8bbf5ca4e3c13d1e6980fb3969701a1f9dd3ac3e4c0e75fce015",
+    "adaptive": "555a7e5717626f0ef350f562082039925ac8a70a6a2d9ec087339285fd4ac2a2",
+    "cell-M": "44d01a87cc137ec7081387787f0735292c6c7a73a5058da32647f46679b4f240",
+    "cell-U": "4898043d14222cad6ed2385e91ae0ba9c69e094ef6b0a441f344a65abd3e2431",
+    "cell-P": "581eed5729f9a210b083fa39c3aecece7409586f68587ec9c3d615ab8bb5f7f2",
+    "cell-MU": "269ea78a60c8f35cdc39316fc19de89bdd37ad8bab58ef4da3d4bea7da5c5ad3",
+    "cell-MP": "64e4eb77b8fc9bd7837ec1bf80d0cd9c67c4e36082e0d7aa5bffc0b2106a84d3",
+    "cell-UP": "ed84c292b34eb180c22f796195746d78fc01c70d73d4fd4487ee0a20e80bb309",
+    "cell-MUP": "485c274296d9f78fd1a73ae3f0db465f0b44b1cbcf5712d448c5663f2d493a33"
+  }
+}
