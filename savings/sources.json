@@ -1,0 +1,105 @@
+{
+  "sources": {
+    "ted-en.gz": {
+      "url": "https://object.pouta.csc.fi/OPUS-TED2020/v1/mono/en.txt.gz",
+      "prefix_sha256": "943841a253f311d2321554759b51c14674aba4b7ad6cad2dbd580e130a408525",
+      "rows": 1200
+    },
+    "ted-hi.gz": {
+      "url": "https://object.pouta.csc.fi/OPUS-TED2020/v1/mono/hi.txt.gz",
+      "prefix_sha256": "ee3251181e49c5240a437fd1542b2b5eaec11ff7380b79dff79219ec5d356779",
+      "rows": 1200
+    },
+    "ted-ar.gz": {
+      "url": "https://object.pouta.csc.fi/OPUS-TED2020/v1/mono/ar.txt.gz",
+      "prefix_sha256": "153cfd3ab020e9323de911a27c5373d82ec23dadf8477ce23a0e96be45420bce",
+      "rows": 1200
+    },
+    "ted-zh.gz": {
+      "url": "https://object.pouta.csc.fi/OPUS-TED2020/v1/mono/zh_cn.txt.gz",
+      "prefix_sha256": "dee2998f28b3a52814f04a176c54a5d0d49e0283e1995040e2a12ccfc8bdedf8",
+      "rows": 1200
+    },
+    "ted-es.gz": {
+      "url": "https://object.pouta.csc.fi/OPUS-TED2020/v1/mono/es.txt.gz",
+      "prefix_sha256": "9a9ef4580730587ffdb2d7bab93c97752d47314454e2b48dba77de814c3b38fb",
+      "rows": 1200
+    },
+    "ted-ja.gz": {
+      "url": "https://object.pouta.csc.fi/OPUS-TED2020/v1/mono/ja.txt.gz",
+      "prefix_sha256": "0f76856ed1ee1642d3c1aa1fd606c1a30dd0fbfaa625da6315e7b8b018729791",
+      "rows": 1200
+    },
+    "ted-bn.gz": {
+      "url": "https://object.pouta.csc.fi/OPUS-TED2020/v1/mono/bn.txt.gz",
+      "prefix_sha256": "e4649e2f7352e5beeaf84ce3381027ac32a90a01174498cc407f412c91f5fd18",
+      "rows": 1200
+    },
+    "ted-mr.gz": {
+      "url": "https://object.pouta.csc.fi/OPUS-TED2020/v1/mono/mr.txt.gz",
+      "prefix_sha256": "72810a1a9cf6c2bc2384985b40239194f3e1c2dca03df6f3c8487b9be3972181",
+      "rows": 1200
+    },
+    "ted-ta.gz": {
+      "url": "https://object.pouta.csc.fi/OPUS-TED2020/v1/mono/ta.txt.gz",
+      "prefix_sha256": "d623f1646c4ed2a5202eb16b7d906427197e3576ee9c128b7c4ca725f635836c",
+      "rows": 1200
+    },
+    "ted-te.gz": {
+      "url": "https://object.pouta.csc.fi/OPUS-TED2020/v1/mono/te.txt.gz",
+      "prefix_sha256": "5948dec23b3348f3c67c477212a571ccbdb39aca26684848651181caf0f7004e",
+      "rows": 1200
+    },
+    "gnome-en.gz": {
+      "url": "https://object.pouta.csc.fi/OPUS-GNOME/v1/mono/en.txt.gz",
+      "prefix_sha256": "5f39a56a2339be6364bb7e246c0d1a543bfdc2735529f19e509001d42e4e8503",
+      "rows": 450
+    },
+    "gnome-hi.gz": {
+      "url": "https://object.pouta.csc.fi/OPUS-GNOME/v1/mono/hi.txt.gz",
+      "prefix_sha256": "bc6ca5ea86cac918456d7c4b900485273d85981b6fc39cbe2013438c680da6e3",
+      "rows": 450
+    },
+    "gnome-ar.gz": {
+      "url": "https://object.pouta.csc.fi/OPUS-GNOME/v1/mono/ar.txt.gz",
+      "prefix_sha256": "5bdf111260072d68bd33164e307ddfd9c0bd1196b7f3ff1c740377b22f9fa4d0",
+      "rows": 450
+    },
+    "gnome-zh.gz": {
+      "url": "https://object.pouta.csc.fi/OPUS-GNOME/v1/mono/zh_CN.txt.gz",
+      "prefix_sha256": "cb2af5d55fadefc1f7c5d83947802d82f9f206e249b7c677e383b7f39f07ff74",
+      "rows": 450
+    },
+    "gnome-es.gz": {
+      "url": "https://object.pouta.csc.fi/OPUS-GNOME/v1/mono/es.txt.gz",
+      "prefix_sha256": "d649fa56cf1258f4e7cb20d6d3ba8bb7a357dcfb93396a7c2de9d0fce166eced",
+      "rows": 450
+    },
+    "gnome-ja.gz": {
+      "url": "https://object.pouta.csc.fi/OPUS-GNOME/v1/mono/ja.txt.gz",
+      "prefix_sha256": "b234a5f741e5e1a15b87a5f7362e8fbafa51063845771e79504452e9e4ad788f",
+      "rows": 450
+    },
+    "gnome-bn.gz": {
+      "url": "https://object.pouta.csc.fi/OPUS-GNOME/v1/mono/bn.txt.gz",
+      "prefix_sha256": "25524c5dd2759d40dc7f6ca9714ee716f6c924050a174a97a9f068ad4c3981e8",
+      "rows": 450
+    },
+    "gnome-mr.gz": {
+      "url": "https://object.pouta.csc.fi/OPUS-GNOME/v1/mono/mr.txt.gz",
+      "prefix_sha256": "fd5037ed78e62c8bc4034f3998fdb9604ac5d5d64bda4ce7647d7ebcc2b9ac34",
+      "rows": 450
+    },
+    "gnome-ta.gz": {
+      "url": "https://object.pouta.csc.fi/OPUS-GNOME/v1/mono/ta.txt.gz",
+      "prefix_sha256": "06daf9418236143d0210157db3fd821a5a9c039f5c267cc2c0d0cad7fad4dfa6",
+      "rows": 450
+    },
+    "gnome-te.gz": {
+      "url": "https://object.pouta.csc.fi/OPUS-GNOME/v1/mono/te.txt.gz",
+      "prefix_sha256": "25198783083b3c048cce1ed514001c059974b4780dec285f05c6a77082ec144f",
+      "rows": 450
+    }
+  },
+  "sha256": "6bbad567a9b84d2481f1c23bcd1ecf5727103ddf8f81f5ba2f4425fbea7295d4"
+}

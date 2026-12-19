@@ -74,7 +74,7 @@ def trie_arrays(vocab):
 
 
 class Device:
-    def __init__(self):
+    def __init__(self, kernel=KERNEL):
         if sys.platform == "win32":
             for folder in sys.path:
                 root = Path(folder) / "nvidia/cuda_nvrtc"
@@ -90,7 +90,7 @@ class Device:
         self.ctx = ok(d.cuDevicePrimaryCtxRetain(self.dev))
         ok(d.cuCtxSetCurrent(self.ctx))
         self.name = ok(d.cuDeviceGetName(128, self.dev)).decode().split(chr(0))[0]
-        program = ok(rtc.nvrtcCreateProgram(KERNEL, b"demand.cu", 0, [], []))
+        program = ok(rtc.nvrtcCreateProgram(kernel, b"demand.cu", 0, [], []))
         ok(rtc.nvrtcCompileProgram(program, 1, [b"--gpu-architecture=compute_75"]))
         ptx = bytes(ok(rtc.nvrtcGetPTXSize(program)))
         ok(rtc.nvrtcGetPTX(program, ptx))

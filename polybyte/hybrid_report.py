@@ -37,13 +37,17 @@ def summarize(fresh):
 
 def intervals(size, n=2000):
     models = [read(RESULT, name)[size] for name in ("hybrid", *METHODS)]
+    return paired_intervals(models, METHODS, ("flores", "xlsum"), {"flores"}, n)
+
+
+def paired_intervals(models, refs, datasets, aligned, n):
     rng = np.random.default_rng(1729)
     samples = {k: [] for k in LANGS}
-    for ds in ("flores", "xlsum"):
+    for ds in datasets:
         shared = None
         for k in LANGS:
             columns = np.asarray([model[ds][k] for model in models], dtype=np.int32).T
-            if ds == "xlsum" or shared is None:
+            if ds not in aligned or shared is None:
                 shared = rng.integers(
                     0, len(columns), (n, len(columns)), dtype=np.int32
                 )
@@ -54,7 +58,7 @@ def intervals(size, n=2000):
     return {
         group: dict(
             zip(
-                METHODS,
+                refs,
                 np.quantile(
                     np.mean([samples[k] for k in keys], axis=(0, 1)),
                     [0.025, 0.975],
