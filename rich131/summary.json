@@ -1,0 +1,488 @@
+{
+  "size": 131072,
+  "pool": 509177,
+  "hashes": {
+    "bpe-131072": "a79e647e41c599f96c425f22578ab388f8a4aec3387ea4e7dd487a9c04b85134",
+    "wordpiece-131072": "13b2b60314230a02267bd27133c4fe95b83e2e576d0d1e649d13775717fee1e9",
+    "marked-131072": "540b3f65cc7223476bde3aab326bd642a44e1a64b650b8e062e1a57bc0ab48e9",
+    "iterated-131072": "87725261c9047b20f2d0a8820992a031a04305a5831f1aa4eaa96f5faa311b40",
+    "balanced-131072": "47e7273db79d3cb838706f52a799f4e7aceb5fdc7c81a722d337b302d4e6e98e"
+  },
+  "groups": {
+    "Original six": [
+      "en",
+      "hi",
+      "ar",
+      "zh",
+      "es",
+      "ja"
+    ],
+    "Indic": [
+      "hi",
+      "bn",
+      "mr",
+      "ta",
+      "te"
+    ]
+  },
+  "totals": {
+    "opus": {
+      "ted": {
+        "en": {
+          "rows": 1200,
+          "bpe": 24987,
+          "wordpiece": 25095,
+          "marked": 25836,
+          "iterated": 22868,
+          "balanced": 22770
+        },
+        "hi": {
+          "rows": 1200,
+          "bpe": 66436,
+          "wordpiece": 66445,
+          "marked": 29548,
+          "iterated": 26116,
+          "balanced": 25805
+        },
+        "ar": {
+          "rows": 1200,
+          "bpe": 26181,
+          "wordpiece": 26412,
+          "marked": 27408,
+          "iterated": 25724,
+          "balanced": 25715
+        },
+        "zh": {
+          "rows": 1200,
+          "bpe": 25942,
+          "wordpiece": 26718,
+          "marked": 27455,
+          "iterated": 26108,
+          "balanced": 27249
+        },
+        "es": {
+          "rows": 1200,
+          "bpe": 24368,
+          "wordpiece": 24417,
+          "marked": 25540,
+          "iterated": 21909,
+          "balanced": 21773
+        },
+        "ja": {
+          "rows": 1200,
+          "bpe": 24113,
+          "wordpiece": 24835,
+          "marked": 26057,
+          "iterated": 25505,
+          "balanced": 26289
+        },
+        "bn": {
+          "rows": 1200,
+          "bpe": 75436,
+          "wordpiece": 75489,
+          "marked": 32462,
+          "iterated": 32625,
+          "balanced": 32360
+        },
+        "mr": {
+          "rows": 1200,
+          "bpe": 67228,
+          "wordpiece": 67255,
+          "marked": 25831,
+          "iterated": 24772,
+          "balanced": 24179
+        },
+        "ta": {
+          "rows": 1200,
+          "bpe": 84565,
+          "wordpiece": 84586,
+          "marked": 24797,
+          "iterated": 24555,
+          "balanced": 24284
+        },
+        "te": {
+          "rows": 1200,
+          "bpe": 79651,
+          "wordpiece": 79682,
+          "marked": 28077,
+          "iterated": 28350,
+          "balanced": 27652
+        }
+      },
+      "gnome": {
+        "en": {
+          "rows": 450,
+          "bpe": 8746,
+          "wordpiece": 9018,
+          "marked": 9238,
+          "iterated": 8626,
+          "balanced": 8598
+        },
+        "hi": {
+          "rows": 450,
+          "bpe": 11680,
+          "wordpiece": 11720,
+          "marked": 5458,
+          "iterated": 5102,
+          "balanced": 5065
+        },
+        "ar": {
+          "rows": 450,
+          "bpe": 4573,
+          "wordpiece": 4709,
+          "marked": 4678,
+          "iterated": 4545,
+          "balanced": 4547
+        },
+        "zh": {
+          "rows": 450,
+          "bpe": 9669,
+          "wordpiece": 10036,
+          "marked": 10257,
+          "iterated": 9754,
+          "balanced": 10277
+        },
+        "es": {
+          "rows": 450,
+          "bpe": 9417,
+          "wordpiece": 9580,
+          "marked": 9873,
+          "iterated": 8855,
+          "balanced": 8819
+        },
+        "ja": {
+          "rows": 450,
+          "bpe": 7384,
+          "wordpiece": 7482,
+          "marked": 7907,
+          "iterated": 7423,
+          "balanced": 7716
+        },
+        "bn": {
+          "rows": 450,
+          "bpe": 12588,
+          "wordpiece": 12604,
+          "marked": 5715,
+          "iterated": 5827,
+          "balanced": 5761
+        },
+        "mr": {
+          "rows": 450,
+          "bpe": 11391,
+          "wordpiece": 11426,
+          "marked": 5126,
+          "iterated": 5015,
+          "balanced": 4924
+        },
+        "ta": {
+          "rows": 450,
+          "bpe": 13137,
+          "wordpiece": 13170,
+          "marked": 4398,
+          "iterated": 4403,
+          "balanced": 4346
+        },
+        "te": {
+          "rows": 450,
+          "bpe": 13050,
+          "wordpiece": 13084,
+          "marked": 5793,
+          "iterated": 5715,
+          "balanced": 5602
+        }
+      }
+    },
+    "fresh": {
+      "flores": {
+        "en": {
+          "rows": 997,
+          "bpe": 27163,
+          "wordpiece": 27302,
+          "marked": 28482,
+          "iterated": 24521,
+          "balanced": 24467
+        },
+        "hi": {
+          "rows": 997,
+          "bpe": 81374,
+          "wordpiece": 81410,
+          "marked": 33352,
+          "iterated": 28260,
+          "balanced": 27835
+        },
+        "ar": {
+          "rows": 997,
+          "bpe": 28573,
+          "wordpiece": 28765,
+          "marked": 29702,
+          "iterated": 27051,
+          "balanced": 27023
+        },
+        "zh": {
+          "rows": 997,
+          "bpe": 25609,
+          "wordpiece": 26627,
+          "marked": 27385,
+          "iterated": 25583,
+          "balanced": 26841
+        },
+        "es": {
+          "rows": 997,
+          "bpe": 32637,
+          "wordpiece": 32751,
+          "marked": 34356,
+          "iterated": 28653,
+          "balanced": 28403
+        },
+        "ja": {
+          "rows": 997,
+          "bpe": 25912,
+          "wordpiece": 27061,
+          "marked": 28081,
+          "iterated": 25418,
+          "balanced": 26344
+        },
+        "bn": {
+          "rows": 997,
+          "bpe": 88604,
+          "wordpiece": 88686,
+          "marked": 32669,
+          "iterated": 32320,
+          "balanced": 32032
+        },
+        "mr": {
+          "rows": 997,
+          "bpe": 89376,
+          "wordpiece": 89432,
+          "marked": 29933,
+          "iterated": 28431,
+          "balanced": 27731
+        },
+        "ta": {
+          "rows": 997,
+          "bpe": 108012,
+          "wordpiece": 108049,
+          "marked": 29970,
+          "iterated": 29181,
+          "balanced": 28867
+        },
+        "te": {
+          "rows": 997,
+          "bpe": 92766,
+          "wordpiece": 92846,
+          "marked": 32144,
+          "iterated": 31498,
+          "balanced": 30690
+        }
+      },
+      "xlsum": {
+        "en": {
+          "rows": 800,
+          "bpe": 22386,
+          "wordpiece": 22531,
+          "marked": 23541,
+          "iterated": 20812,
+          "balanced": 20740
+        },
+        "hi": {
+          "rows": 800,
+          "bpe": 72406,
+          "wordpiece": 72434,
+          "marked": 28269,
+          "iterated": 24746,
+          "balanced": 24445
+        },
+        "ar": {
+          "rows": 800,
+          "bpe": 26885,
+          "wordpiece": 27018,
+          "marked": 28799,
+          "iterated": 26429,
+          "balanced": 26419
+        },
+        "zh": {
+          "rows": 800,
+          "bpe": 27223,
+          "wordpiece": 28419,
+          "marked": 29098,
+          "iterated": 27174,
+          "balanced": 28522
+        },
+        "es": {
+          "rows": 800,
+          "bpe": 29699,
+          "wordpiece": 29841,
+          "marked": 31412,
+          "iterated": 26465,
+          "balanced": 26265
+        },
+        "ja": {
+          "rows": 800,
+          "bpe": 36046,
+          "wordpiece": 38075,
+          "marked": 38840,
+          "iterated": 34780,
+          "balanced": 35896
+        },
+        "bn": {
+          "rows": 800,
+          "bpe": 83847,
+          "wordpiece": 83889,
+          "marked": 26136,
+          "iterated": 25289,
+          "balanced": 24965
+        },
+        "mr": {
+          "rows": 800,
+          "bpe": 94859,
+          "wordpiece": 94904,
+          "marked": 32413,
+          "iterated": 30467,
+          "balanced": 29642
+        },
+        "ta": {
+          "rows": 800,
+          "bpe": 108265,
+          "wordpiece": 108307,
+          "marked": 29398,
+          "iterated": 28887,
+          "balanced": 28597
+        },
+        "te": {
+          "rows": 800,
+          "bpe": 96316,
+          "wordpiece": 96350,
+          "marked": 32439,
+          "iterated": 31197,
+          "balanced": 30214
+        }
+      }
+    }
+  },
+  "ci": {
+    "opus": {
+      "iterated": {
+        "Original six": {
+          "bpe": [
+            11.199503620995355,
+            11.692891059769195
+          ],
+          "wordpiece": [
+            12.868159947256963,
+            13.36349035642604
+          ],
+          "marked": [
+            7.097166958971909,
+            7.519337784351992
+          ]
+        },
+        "Indic": {
+          "bpe": [
+            60.2150564952026,
+            60.703418797778035
+          ],
+          "wordpiece": [
+            60.279814949608664,
+            60.76136867150511
+          ],
+          "marked": [
+            2.0543414339946326,
+            2.5836798044402203
+          ]
+        }
+      },
+      "balanced": {
+        "Original six": {
+          "bpe": [
+            9.970038432120075,
+            10.482042055473165
+          ],
+          "wordpiece": [
+            11.681628675909517,
+            12.183285736175982
+          ],
+          "marked": [
+            6.035533182319482,
+            6.464424072845965
+          ]
+        },
+        "Indic": {
+          "bpe": [
+            60.7937271536992,
+            61.28327792168437
+          ],
+          "wordpiece": [
+            60.86641902005522,
+            61.34163165789705
+          ],
+          "marked": [
+            3.497498814177759,
+            4.0347124055204
+          ]
+        }
+      }
+    },
+    "fresh": {
+      "iterated": {
+        "Original six": {
+          "bpe": [
+            15.129712811465241,
+            15.480674528982206
+          ],
+          "wordpiece": [
+            16.826240569315257,
+            17.164823028843475
+          ],
+          "marked": [
+            11.17056482141359,
+            11.47514041840725
+          ]
+        },
+        "Indic": {
+          "bpe": [
+            67.89808608893223,
+            68.1985981248242
+          ],
+          "wordpiece": [
+            67.91609302322578,
+            68.21582834308552
+          ],
+          "marked": [
+            5.167769396273586,
+            5.498729750772079
+          ]
+        }
+      },
+      "balanced": {
+        "Original six": {
+          "bpe": [
+            14.005755709016277,
+            14.359096868173838
+          ],
+          "wordpiece": [
+            15.760442278014338,
+            16.101472147087424
+          ],
+          "marked": [
+            10.24221006124353,
+            10.557661509372394
+          ]
+        },
+        "Indic": {
+          "bpe": [
+            68.4733534536065,
+            68.77407042864333
+          ],
+          "wordpiece": [
+            68.49195509233057,
+            68.78950162708594
+          ],
+          "marked": [
+            6.860479544221624,
+            7.181560141378273
+          ]
+        }
+      }
+    }
+  }
+}
