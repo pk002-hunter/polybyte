@@ -2,6 +2,12 @@
 
 A standalone Python tokenizer and a reproducible experiment on multilingual text. Polybyte keeps combining marks with letters, learns a byte vocabulary with Hugging Face Tokenizers, then uses a trie and dynamic programming to find a shortest segmentation within each text chunk. It preserves whitespace, casing and Unicode. IDs belong to the specific trained model.
 
+## GPU pruning by token savings (Experiment 06)
+
+[Interactive dashboard](dashboard/index.html) · [Method](SAVINGS.md) · [Per-size results](savings/REPORT.md)
+
+Exact leave-one-out deletion-cost pruning on the frozen one-million-row cross-word pool reached 5.29% fewer tokens than byte BPE and 7.61% fewer than byte WordPiece on the original six languages at 65,536 IDs, and 2.05% fewer than Unicode-aware BPE on the five Indic languages at 32,768 IDs on OPUS TED2020 + GNOME. At 65,536 IDs on the original six, savings pruning used 1.65% more tokens than frequency pruning. Both 15% targets remain open.
+
 ## Cross-word learning with GPU pruning
 
 [Interactive dashboard](dashboard/index.html) · [Study and reproduction](HYBRID.md) · [Per-size results](hybrid/REPORT.md)

@@ -82,8 +82,7 @@ function render(){
   $("value").classList.toggle("loss",result<0);
   $("interval").textContent=limits?"95% interval  "+limits.map(v=>pct(v)).join(" to "):"Earlier evaluation · rescored";
   if(ref==="frequency"||ref==="savings"){
-    const diff=score("frequency");
-    $("gap").textContent=diff===0?"Identical token counts":"Direct pruning delta · "+pct(diff)+" ("+(diff<0?"more":"fewer")+" tokens with savings)";
+    $("gap").textContent=result===0?"Identical token counts":"Direct pruning delta · "+pct(result)+" ("+(result<0?"more":"fewer")+" tokens with "+models[model].split(" · ")[0].toLowerCase()+")";
   }else{
     $("gap").textContent=Math.abs(result-15).toFixed(2)+" percentage points "+(result>=15?"above":"below")+" 15%";
   }
