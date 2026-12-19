@@ -1,0 +1,1699 @@
+{
+  "totals": {
+    "fresh": {
+      "8192": {
+        "flores": {
+          "en": {
+            "hybrid": 44829,
+            "rows": 997,
+            "polybyte": 45986,
+            "bpe": 44085,
+            "wordpiece": 45086,
+            "marked": 47128,
+            "phrase": 46357
+          },
+          "hi": {
+            "hybrid": 50171,
+            "rows": 997,
+            "polybyte": 51674,
+            "bpe": 84988,
+            "wordpiece": 85299,
+            "marked": 52186,
+            "phrase": 52541
+          },
+          "ar": {
+            "hybrid": 48716,
+            "rows": 997,
+            "polybyte": 49044,
+            "bpe": 47373,
+            "wordpiece": 48531,
+            "marked": 50557,
+            "phrase": 50133
+          },
+          "zh": {
+            "hybrid": 48494,
+            "rows": 997,
+            "polybyte": 47137,
+            "bpe": 40947,
+            "wordpiece": 44250,
+            "marked": 44223,
+            "phrase": 43574
+          },
+          "es": {
+            "hybrid": 52387,
+            "rows": 997,
+            "polybyte": 55018,
+            "bpe": 52959,
+            "wordpiece": 53722,
+            "marked": 56503,
+            "phrase": 53560
+          },
+          "ja": {
+            "hybrid": 49184,
+            "rows": 997,
+            "polybyte": 48824,
+            "bpe": 43852,
+            "wordpiece": 46992,
+            "marked": 47006,
+            "phrase": 45846
+          },
+          "bn": {
+            "hybrid": 56721,
+            "rows": 997,
+            "polybyte": 56829,
+            "bpe": 93075,
+            "wordpiece": 93869,
+            "marked": 55011,
+            "phrase": 56858
+          },
+          "mr": {
+            "hybrid": 51172,
+            "rows": 997,
+            "polybyte": 51801,
+            "bpe": 93376,
+            "wordpiece": 94031,
+            "marked": 52417,
+            "phrase": 54031
+          },
+          "ta": {
+            "hybrid": 52669,
+            "rows": 997,
+            "polybyte": 52118,
+            "bpe": 111407,
+            "wordpiece": 111925,
+            "marked": 53599,
+            "phrase": 54961
+          },
+          "te": {
+            "hybrid": 58171,
+            "rows": 997,
+            "polybyte": 58087,
+            "bpe": 97441,
+            "wordpiece": 98233,
+            "marked": 58858,
+            "phrase": 60829
+          }
+        },
+        "xlsum": {
+          "en": {
+            "hybrid": 37149,
+            "rows": 800,
+            "polybyte": 37899,
+            "bpe": 36256,
+            "wordpiece": 37162,
+            "marked": 38668,
+            "phrase": 38645
+          },
+          "hi": {
+            "hybrid": 44720,
+            "rows": 800,
+            "polybyte": 45201,
+            "bpe": 76049,
+            "wordpiece": 76386,
+            "marked": 45831,
+            "phrase": 46037
+          },
+          "ar": {
+            "hybrid": 49223,
+            "rows": 800,
+            "polybyte": 49565,
+            "bpe": 47390,
+            "wordpiece": 48551,
+            "marked": 51436,
+            "phrase": 51080
+          },
+          "zh": {
+            "hybrid": 51571,
+            "rows": 800,
+            "polybyte": 50430,
+            "bpe": 43422,
+            "wordpiece": 46997,
+            "marked": 46875,
+            "phrase": 46481
+          },
+          "es": {
+            "hybrid": 47865,
+            "rows": 800,
+            "polybyte": 49905,
+            "bpe": 48511,
+            "wordpiece": 49120,
+            "marked": 51365,
+            "phrase": 49042
+          },
+          "ja": {
+            "hybrid": 65979,
+            "rows": 800,
+            "polybyte": 66968,
+            "bpe": 59840,
+            "wordpiece": 64083,
+            "marked": 64145,
+            "phrase": 61880
+          },
+          "bn": {
+            "hybrid": 49813,
+            "rows": 800,
+            "polybyte": 49031,
+            "bpe": 87702,
+            "wordpiece": 88475,
+            "marked": 49184,
+            "phrase": 50889
+          },
+          "mr": {
+            "hybrid": 54100,
+            "rows": 800,
+            "polybyte": 54817,
+            "bpe": 99219,
+            "wordpiece": 99902,
+            "marked": 55642,
+            "phrase": 56932
+          },
+          "ta": {
+            "hybrid": 52632,
+            "rows": 800,
+            "polybyte": 52078,
+            "bpe": 111873,
+            "wordpiece": 112374,
+            "marked": 54340,
+            "phrase": 54937
+          },
+          "te": {
+            "hybrid": 58633,
+            "rows": 800,
+            "polybyte": 58780,
+            "bpe": 100378,
+            "wordpiece": 101061,
+            "marked": 59531,
+            "phrase": 60230
+          }
+        }
+      },
+      "16384": {
+        "flores": {
+          "en": {
+            "hybrid": 38779,
+            "rows": 997,
+            "polybyte": 40414,
+            "bpe": 37627,
+            "wordpiece": 38497,
+            "marked": 40856,
+            "phrase": 39457
+          },
+          "hi": {
+            "hybrid": 43487,
+            "rows": 997,
+            "polybyte": 45033,
+            "bpe": 83391,
+            "wordpiece": 83662,
+            "marked": 45590,
+            "phrase": 45645
+          },
+          "ar": {
+            "hybrid": 42139,
+            "rows": 997,
+            "polybyte": 43038,
+            "bpe": 41296,
+            "wordpiece": 42192,
+            "marked": 43835,
+            "phrase": 43282
+          },
+          "zh": {
+            "hybrid": 40187,
+            "rows": 997,
+            "polybyte": 39255,
+            "bpe": 35592,
+            "wordpiece": 38028,
+            "marked": 38486,
+            "phrase": 37720
+          },
+          "es": {
+            "hybrid": 45525,
+            "rows": 997,
+            "polybyte": 48406,
+            "bpe": 45414,
+            "wordpiece": 45954,
+            "marked": 49078,
+            "phrase": 45701
+          },
+          "ja": {
+            "hybrid": 40938,
+            "rows": 997,
+            "polybyte": 41508,
+            "bpe": 37727,
+            "wordpiece": 40369,
+            "marked": 41104,
+            "phrase": 39290
+          },
+          "bn": {
+            "hybrid": 48581,
+            "rows": 997,
+            "polybyte": 48548,
+            "bpe": 91010,
+            "wordpiece": 91382,
+            "marked": 47704,
+            "phrase": 49684
+          },
+          "mr": {
+            "hybrid": 43679,
+            "rows": 997,
+            "polybyte": 43438,
+            "bpe": 91653,
+            "wordpiece": 91989,
+            "marked": 44527,
+            "phrase": 47368
+          },
+          "ta": {
+            "hybrid": 43983,
+            "rows": 997,
+            "polybyte": 44384,
+            "bpe": 109920,
+            "wordpiece": 110118,
+            "marked": 45966,
+            "phrase": 47983
+          },
+          "te": {
+            "hybrid": 48764,
+            "rows": 997,
+            "polybyte": 49397,
+            "bpe": 95575,
+            "wordpiece": 95948,
+            "marked": 50094,
+            "phrase": 52869
+          }
+        },
+        "xlsum": {
+          "en": {
+            "hybrid": 32303,
+            "rows": 800,
+            "polybyte": 33420,
+            "bpe": 31231,
+            "wordpiece": 31939,
+            "marked": 33703,
+            "phrase": 32850
+          },
+          "hi": {
+            "hybrid": 38642,
+            "rows": 800,
+            "polybyte": 39471,
+            "bpe": 74569,
+            "wordpiece": 74868,
+            "marked": 40024,
+            "phrase": 40202
+          },
+          "ar": {
+            "hybrid": 42611,
+            "rows": 800,
+            "polybyte": 42800,
+            "bpe": 40340,
+            "wordpiece": 41282,
+            "marked": 43874,
+            "phrase": 43858
+          },
+          "zh": {
+            "hybrid": 42584,
+            "rows": 800,
+            "polybyte": 41736,
+            "bpe": 37737,
+            "wordpiece": 40218,
+            "marked": 40581,
+            "phrase": 40003
+          },
+          "es": {
+            "hybrid": 41800,
+            "rows": 800,
+            "polybyte": 44034,
+            "bpe": 41476,
+            "wordpiece": 42039,
+            "marked": 44845,
+            "phrase": 42114
+          },
+          "ja": {
+            "hybrid": 54745,
+            "rows": 800,
+            "polybyte": 56395,
+            "bpe": 52198,
+            "wordpiece": 55661,
+            "marked": 56049,
+            "phrase": 53337
+          },
+          "bn": {
+            "hybrid": 41602,
+            "rows": 800,
+            "polybyte": 41069,
+            "bpe": 85776,
+            "wordpiece": 86081,
+            "marked": 41659,
+            "phrase": 43528
+          },
+          "mr": {
+            "hybrid": 46148,
+            "rows": 800,
+            "polybyte": 46333,
+            "bpe": 97238,
+            "wordpiece": 97576,
+            "marked": 47465,
+            "phrase": 50172
+          },
+          "ta": {
+            "hybrid": 44594,
+            "rows": 800,
+            "polybyte": 44741,
+            "bpe": 110294,
+            "wordpiece": 110558,
+            "marked": 46519,
+            "phrase": 48349
+          },
+          "te": {
+            "hybrid": 49101,
+            "rows": 800,
+            "polybyte": 50166,
+            "bpe": 98616,
+            "wordpiece": 98969,
+            "marked": 50679,
+            "phrase": 52221
+          }
+        }
+      },
+      "32768": {
+        "flores": {
+          "en": {
+            "hybrid": 33308,
+            "rows": 997,
+            "polybyte": 34819,
+            "bpe": 32550,
+            "wordpiece": 33039,
+            "marked": 35413,
+            "phrase": 33651
+          },
+          "hi": {
+            "hybrid": 37105,
+            "rows": 997,
+            "polybyte": 39708,
+            "bpe": 82255,
+            "wordpiece": 82338,
+            "marked": 40189,
+            "phrase": 39722
+          },
+          "ar": {
+            "hybrid": 36558,
+            "rows": 997,
+            "polybyte": 37583,
+            "bpe": 35931,
+            "wordpiece": 36498,
+            "marked": 38234,
+            "phrase": 37483
+          },
+          "zh": {
+            "hybrid": 33942,
+            "rows": 997,
+            "polybyte": 34065,
+            "bpe": 31599,
+            "wordpiece": 33275,
+            "marked": 33865,
+            "phrase": 32927
+          },
+          "es": {
+            "hybrid": 39585,
+            "rows": 997,
+            "polybyte": 42506,
+            "bpe": 39580,
+            "wordpiece": 39844,
+            "marked": 42763,
+            "phrase": 38988
+          },
+          "ja": {
+            "hybrid": 34768,
+            "rows": 997,
+            "polybyte": 35498,
+            "bpe": 32962,
+            "wordpiece": 34749,
+            "marked": 35685,
+            "phrase": 34408
+          },
+          "bn": {
+            "hybrid": 41855,
+            "rows": 997,
+            "polybyte": 41940,
+            "bpe": 89814,
+            "wordpiece": 89989,
+            "marked": 41162,
+            "phrase": 43648
+          },
+          "mr": {
+            "hybrid": 37598,
+            "rows": 997,
+            "polybyte": 37627,
+            "bpe": 90471,
+            "wordpiece": 90635,
+            "marked": 38369,
+            "phrase": 41247
+          },
+          "ta": {
+            "hybrid": 37604,
+            "rows": 997,
+            "polybyte": 37810,
+            "bpe": 108989,
+            "wordpiece": 109073,
+            "marked": 39504,
+            "phrase": 41672
+          },
+          "te": {
+            "hybrid": 42254,
+            "rows": 997,
+            "polybyte": 41890,
+            "bpe": 94309,
+            "wordpiece": 94463,
+            "marked": 42959,
+            "phrase": 46254
+          }
+        },
+        "xlsum": {
+          "en": {
+            "hybrid": 27998,
+            "rows": 800,
+            "polybyte": 29234,
+            "bpe": 27118,
+            "wordpiece": 27610,
+            "marked": 29491,
+            "phrase": 28375
+          },
+          "hi": {
+            "hybrid": 33130,
+            "rows": 800,
+            "polybyte": 34463,
+            "bpe": 73300,
+            "wordpiece": 73332,
+            "marked": 34971,
+            "phrase": 35205
+          },
+          "ar": {
+            "hybrid": 36396,
+            "rows": 800,
+            "polybyte": 36772,
+            "bpe": 34597,
+            "wordpiece": 35009,
+            "marked": 37677,
+            "phrase": 37498
+          },
+          "zh": {
+            "hybrid": 36232,
+            "rows": 800,
+            "polybyte": 36079,
+            "bpe": 33303,
+            "wordpiece": 35319,
+            "marked": 35784,
+            "phrase": 35061
+          },
+          "es": {
+            "hybrid": 36548,
+            "rows": 800,
+            "polybyte": 38913,
+            "bpe": 36360,
+            "wordpiece": 36603,
+            "marked": 39226,
+            "phrase": 36201
+          },
+          "ja": {
+            "hybrid": 47495,
+            "rows": 800,
+            "polybyte": 49479,
+            "bpe": 46040,
+            "wordpiece": 48917,
+            "marked": 49641,
+            "phrase": 46887
+          },
+          "bn": {
+            "hybrid": 35294,
+            "rows": 800,
+            "polybyte": 34734,
+            "bpe": 84878,
+            "wordpiece": 85028,
+            "marked": 35065,
+            "phrase": 37690
+          },
+          "mr": {
+            "hybrid": 39890,
+            "rows": 800,
+            "polybyte": 40358,
+            "bpe": 96051,
+            "wordpiece": 96200,
+            "marked": 41640,
+            "phrase": 44276
+          },
+          "ta": {
+            "hybrid": 37762,
+            "rows": 800,
+            "polybyte": 37852,
+            "bpe": 109158,
+            "wordpiece": 109269,
+            "marked": 39390,
+            "phrase": 41841
+          },
+          "te": {
+            "hybrid": 42132,
+            "rows": 800,
+            "polybyte": 42826,
+            "bpe": 97286,
+            "wordpiece": 97416,
+            "marked": 43664,
+            "phrase": 45878
+          }
+        }
+      },
+      "65536": {
+        "flores": {
+          "en": {
+            "hybrid": 29212,
+            "rows": 997,
+            "polybyte": 30945,
+            "bpe": 29263,
+            "wordpiece": 29510,
+            "marked": 31233,
+            "phrase": 28970
+          },
+          "hi": {
+            "hybrid": 32580,
+            "rows": 997,
+            "polybyte": 35916,
+            "bpe": 81627,
+            "wordpiece": 81703,
+            "marked": 36259,
+            "phrase": 34811
+          },
+          "ar": {
+            "hybrid": 31768,
+            "rows": 997,
+            "polybyte": 32792,
+            "bpe": 31627,
+            "wordpiece": 31951,
+            "marked": 33586,
+            "phrase": 32871
+          },
+          "zh": {
+            "hybrid": 29365,
+            "rows": 997,
+            "polybyte": 30048,
+            "bpe": 28314,
+            "wordpiece": 29547,
+            "marked": 30326,
+            "phrase": 29386
+          },
+          "es": {
+            "hybrid": 34975,
+            "rows": 997,
+            "polybyte": 37744,
+            "bpe": 35492,
+            "wordpiece": 35681,
+            "marked": 37975,
+            "phrase": 33803
+          },
+          "ja": {
+            "hybrid": 29936,
+            "rows": 997,
+            "polybyte": 30577,
+            "bpe": 29260,
+            "wordpiece": 30718,
+            "marked": 31442,
+            "phrase": 30387
+          },
+          "bn": {
+            "hybrid": 36544,
+            "rows": 997,
+            "polybyte": 37207,
+            "bpe": 88928,
+            "wordpiece": 89073,
+            "marked": 36324,
+            "phrase": 38269
+          },
+          "mr": {
+            "hybrid": 32530,
+            "rows": 997,
+            "polybyte": 33205,
+            "bpe": 89729,
+            "wordpiece": 89891,
+            "marked": 33731,
+            "phrase": 36071
+          },
+          "ta": {
+            "hybrid": 32827,
+            "rows": 997,
+            "polybyte": 33151,
+            "bpe": 108294,
+            "wordpiece": 108392,
+            "marked": 34179,
+            "phrase": 36553
+          },
+          "te": {
+            "hybrid": 36087,
+            "rows": 997,
+            "polybyte": 36129,
+            "bpe": 93298,
+            "wordpiece": 93462,
+            "marked": 36825,
+            "phrase": 40616
+          }
+        },
+        "xlsum": {
+          "en": {
+            "hybrid": 24616,
+            "rows": 800,
+            "polybyte": 25683,
+            "bpe": 24274,
+            "wordpiece": 24430,
+            "marked": 25942,
+            "phrase": 24523
+          },
+          "hi": {
+            "hybrid": 28999,
+            "rows": 800,
+            "polybyte": 30890,
+            "bpe": 72632,
+            "wordpiece": 72679,
+            "marked": 31123,
+            "phrase": 30685
+          },
+          "ar": {
+            "hybrid": 31327,
+            "rows": 800,
+            "polybyte": 32040,
+            "bpe": 30004,
+            "wordpiece": 30343,
+            "marked": 32893,
+            "phrase": 32490
+          },
+          "zh": {
+            "hybrid": 31276,
+            "rows": 800,
+            "polybyte": 31859,
+            "bpe": 30037,
+            "wordpiece": 31454,
+            "marked": 32041,
+            "phrase": 31109
+          },
+          "es": {
+            "hybrid": 32249,
+            "rows": 800,
+            "polybyte": 34410,
+            "bpe": 32463,
+            "wordpiece": 32627,
+            "marked": 34649,
+            "phrase": 31396
+          },
+          "ja": {
+            "hybrid": 41128,
+            "rows": 800,
+            "polybyte": 43488,
+            "bpe": 40554,
+            "wordpiece": 42910,
+            "marked": 43785,
+            "phrase": 41124
+          },
+          "bn": {
+            "hybrid": 29869,
+            "rows": 800,
+            "polybyte": 29488,
+            "bpe": 84199,
+            "wordpiece": 84260,
+            "marked": 29913,
+            "phrase": 32614
+          },
+          "mr": {
+            "hybrid": 34472,
+            "rows": 800,
+            "polybyte": 35523,
+            "bpe": 95283,
+            "wordpiece": 95361,
+            "marked": 36117,
+            "phrase": 38588
+          },
+          "ta": {
+            "hybrid": 32404,
+            "rows": 800,
+            "polybyte": 32607,
+            "bpe": 108564,
+            "wordpiece": 108681,
+            "marked": 33591,
+            "phrase": 36660
+          },
+          "te": {
+            "hybrid": 36183,
+            "rows": 800,
+            "polybyte": 36779,
+            "bpe": 96693,
+            "wordpiece": 96772,
+            "marked": 37414,
+            "phrase": 40021
+          }
+        }
+      }
+    },
+    "repeat": {
+      "8192": {
+        "ntrex": {
+          "en": {
+            "hybrid": 92068,
+            "rows": 1993,
+            "polybyte": 94252,
+            "bpe": 90991,
+            "wordpiece": 93009,
+            "marked": 96668,
+            "phrase": 96333
+          },
+          "hi": {
+            "hybrid": 106950,
+            "rows": 1993,
+            "polybyte": 110513,
+            "bpe": 178091,
+            "wordpiece": 178762,
+            "marked": 111717,
+            "phrase": 112155
+          },
+          "ar": {
+            "hybrid": 102769,
+            "rows": 1993,
+            "polybyte": 103101,
+            "bpe": 100569,
+            "wordpiece": 103131,
+            "marked": 106960,
+            "phrase": 106507
+          },
+          "zh": {
+            "hybrid": 100512,
+            "rows": 1993,
+            "polybyte": 97802,
+            "bpe": 83941,
+            "wordpiece": 90698,
+            "marked": 90894,
+            "phrase": 89788
+          },
+          "es": {
+            "hybrid": 104404,
+            "rows": 1993,
+            "polybyte": 108767,
+            "bpe": 106210,
+            "wordpiece": 107664,
+            "marked": 112410,
+            "phrase": 107393
+          },
+          "ja": {
+            "hybrid": 97579,
+            "rows": 1993,
+            "polybyte": 97291,
+            "bpe": 87753,
+            "wordpiece": 93443,
+            "marked": 93893,
+            "phrase": 91050
+          },
+          "bn": {
+            "hybrid": 113736,
+            "rows": 1993,
+            "polybyte": 113633,
+            "bpe": 185122,
+            "wordpiece": 186602,
+            "marked": 111044,
+            "phrase": 114697
+          },
+          "mr": {
+            "hybrid": 107455,
+            "rows": 1993,
+            "polybyte": 109114,
+            "bpe": 194387,
+            "wordpiece": 195626,
+            "marked": 110547,
+            "phrase": 114071
+          },
+          "ta": {
+            "hybrid": 116311,
+            "rows": 1993,
+            "polybyte": 114273,
+            "bpe": 239330,
+            "wordpiece": 240324,
+            "marked": 118238,
+            "phrase": 119096
+          },
+          "te": {
+            "hybrid": 112241,
+            "rows": 1993,
+            "polybyte": 113000,
+            "bpe": 190248,
+            "wordpiece": 191689,
+            "marked": 114916,
+            "phrase": 118405
+          }
+        },
+        "xlsum": {
+          "en": {
+            "hybrid": 36875,
+            "rows": 800,
+            "polybyte": 37716,
+            "bpe": 36087,
+            "wordpiece": 36907,
+            "marked": 38493,
+            "phrase": 38371
+          },
+          "hi": {
+            "hybrid": 44395,
+            "rows": 800,
+            "polybyte": 44913,
+            "bpe": 75270,
+            "wordpiece": 75624,
+            "marked": 45471,
+            "phrase": 45633
+          },
+          "ar": {
+            "hybrid": 48936,
+            "rows": 800,
+            "polybyte": 49287,
+            "bpe": 46849,
+            "wordpiece": 48125,
+            "marked": 50983,
+            "phrase": 50629
+          },
+          "zh": {
+            "hybrid": 51046,
+            "rows": 800,
+            "polybyte": 50002,
+            "bpe": 43093,
+            "wordpiece": 46658,
+            "marked": 46555,
+            "phrase": 46095
+          },
+          "es": {
+            "hybrid": 48166,
+            "rows": 800,
+            "polybyte": 50100,
+            "bpe": 48725,
+            "wordpiece": 49307,
+            "marked": 51677,
+            "phrase": 49541
+          },
+          "ja": {
+            "hybrid": 67026,
+            "rows": 800,
+            "polybyte": 67981,
+            "bpe": 60547,
+            "wordpiece": 64862,
+            "marked": 64954,
+            "phrase": 62677
+          },
+          "bn": {
+            "hybrid": 50304,
+            "rows": 800,
+            "polybyte": 49569,
+            "bpe": 88807,
+            "wordpiece": 89580,
+            "marked": 49696,
+            "phrase": 51448
+          },
+          "mr": {
+            "hybrid": 54785,
+            "rows": 800,
+            "polybyte": 55544,
+            "bpe": 100625,
+            "wordpiece": 101385,
+            "marked": 56203,
+            "phrase": 57667
+          },
+          "ta": {
+            "hybrid": 52920,
+            "rows": 800,
+            "polybyte": 52279,
+            "bpe": 112650,
+            "wordpiece": 113143,
+            "marked": 54465,
+            "phrase": 55474
+          },
+          "te": {
+            "hybrid": 56886,
+            "rows": 800,
+            "polybyte": 57127,
+            "bpe": 97483,
+            "wordpiece": 98205,
+            "marked": 57732,
+            "phrase": 58494
+          }
+        }
+      },
+      "16384": {
+        "ntrex": {
+          "en": {
+            "hybrid": 80333,
+            "rows": 1993,
+            "polybyte": 82883,
+            "bpe": 78196,
+            "wordpiece": 80172,
+            "marked": 84507,
+            "phrase": 82562
+          },
+          "hi": {
+            "hybrid": 93234,
+            "rows": 1993,
+            "polybyte": 96947,
+            "bpe": 174563,
+            "wordpiece": 175157,
+            "marked": 98681,
+            "phrase": 98048
+          },
+          "ar": {
+            "hybrid": 89434,
+            "rows": 1993,
+            "polybyte": 90647,
+            "bpe": 87895,
+            "wordpiece": 89849,
+            "marked": 93087,
+            "phrase": 92088
+          },
+          "zh": {
+            "hybrid": 82811,
+            "rows": 1993,
+            "polybyte": 80707,
+            "bpe": 73744,
+            "wordpiece": 78245,
+            "marked": 79074,
+            "phrase": 77553
+          },
+          "es": {
+            "hybrid": 91463,
+            "rows": 1993,
+            "polybyte": 96918,
+            "bpe": 92109,
+            "wordpiece": 93122,
+            "marked": 99111,
+            "phrase": 92576
+          },
+          "ja": {
+            "hybrid": 81586,
+            "rows": 1993,
+            "polybyte": 82542,
+            "bpe": 75727,
+            "wordpiece": 80320,
+            "marked": 82073,
+            "phrase": 78859
+          },
+          "bn": {
+            "hybrid": 98716,
+            "rows": 1993,
+            "polybyte": 98743,
+            "bpe": 181166,
+            "wordpiece": 181977,
+            "marked": 97749,
+            "phrase": 100852
+          },
+          "mr": {
+            "hybrid": 92684,
+            "rows": 1993,
+            "polybyte": 91312,
+            "bpe": 190608,
+            "wordpiece": 191299,
+            "marked": 94568,
+            "phrase": 100740
+          },
+          "ta": {
+            "hybrid": 97489,
+            "rows": 1993,
+            "polybyte": 98466,
+            "bpe": 235812,
+            "wordpiece": 236261,
+            "marked": 101734,
+            "phrase": 104752
+          },
+          "te": {
+            "hybrid": 95260,
+            "rows": 1993,
+            "polybyte": 96448,
+            "bpe": 186903,
+            "wordpiece": 187550,
+            "marked": 98556,
+            "phrase": 103321
+          }
+        },
+        "xlsum": {
+          "en": {
+            "hybrid": 32135,
+            "rows": 800,
+            "polybyte": 33224,
+            "bpe": 30969,
+            "wordpiece": 31692,
+            "marked": 33508,
+            "phrase": 32606
+          },
+          "hi": {
+            "hybrid": 38270,
+            "rows": 800,
+            "polybyte": 39038,
+            "bpe": 73751,
+            "wordpiece": 73984,
+            "marked": 39533,
+            "phrase": 39789
+          },
+          "ar": {
+            "hybrid": 42264,
+            "rows": 800,
+            "polybyte": 42540,
+            "bpe": 39924,
+            "wordpiece": 40901,
+            "marked": 43352,
+            "phrase": 43250
+          },
+          "zh": {
+            "hybrid": 42139,
+            "rows": 800,
+            "polybyte": 41327,
+            "bpe": 37520,
+            "wordpiece": 39989,
+            "marked": 40297,
+            "phrase": 39689
+          },
+          "es": {
+            "hybrid": 42089,
+            "rows": 800,
+            "polybyte": 44354,
+            "bpe": 41818,
+            "wordpiece": 42286,
+            "marked": 45133,
+            "phrase": 42374
+          },
+          "ja": {
+            "hybrid": 55588,
+            "rows": 800,
+            "polybyte": 57088,
+            "bpe": 52605,
+            "wordpiece": 56181,
+            "marked": 56618,
+            "phrase": 53881
+          },
+          "bn": {
+            "hybrid": 41909,
+            "rows": 800,
+            "polybyte": 41421,
+            "bpe": 86864,
+            "wordpiece": 87128,
+            "marked": 42033,
+            "phrase": 43836
+          },
+          "mr": {
+            "hybrid": 46594,
+            "rows": 800,
+            "polybyte": 46591,
+            "bpe": 98568,
+            "wordpiece": 98932,
+            "marked": 47687,
+            "phrase": 50660
+          },
+          "ta": {
+            "hybrid": 44777,
+            "rows": 800,
+            "polybyte": 44777,
+            "bpe": 110989,
+            "wordpiece": 111286,
+            "marked": 46607,
+            "phrase": 48653
+          },
+          "te": {
+            "hybrid": 47633,
+            "rows": 800,
+            "polybyte": 48718,
+            "bpe": 95861,
+            "wordpiece": 96241,
+            "marked": 49192,
+            "phrase": 50764
+          }
+        }
+      },
+      "32768": {
+        "ntrex": {
+          "en": {
+            "hybrid": 69529,
+            "rows": 1993,
+            "polybyte": 72802,
+            "bpe": 68164,
+            "wordpiece": 69140,
+            "marked": 73941,
+            "phrase": 71245
+          },
+          "hi": {
+            "hybrid": 80267,
+            "rows": 1993,
+            "polybyte": 85827,
+            "bpe": 172816,
+            "wordpiece": 172948,
+            "marked": 87179,
+            "phrase": 85560
+          },
+          "ar": {
+            "hybrid": 77929,
+            "rows": 1993,
+            "polybyte": 79306,
+            "bpe": 76658,
+            "wordpiece": 77699,
+            "marked": 81193,
+            "phrase": 80252
+          },
+          "zh": {
+            "hybrid": 70765,
+            "rows": 1993,
+            "polybyte": 70703,
+            "bpe": 65668,
+            "wordpiece": 69013,
+            "marked": 70260,
+            "phrase": 68570
+          },
+          "es": {
+            "hybrid": 80483,
+            "rows": 1993,
+            "polybyte": 86165,
+            "bpe": 80789,
+            "wordpiece": 81738,
+            "marked": 87127,
+            "phrase": 80518
+          },
+          "ja": {
+            "hybrid": 69559,
+            "rows": 1993,
+            "polybyte": 71298,
+            "bpe": 66595,
+            "wordpiece": 70340,
+            "marked": 71800,
+            "phrase": 68698
+          },
+          "bn": {
+            "hybrid": 86409,
+            "rows": 1993,
+            "polybyte": 86330,
+            "bpe": 178984,
+            "wordpiece": 179344,
+            "marked": 85032,
+            "phrase": 89188
+          },
+          "mr": {
+            "hybrid": 79867,
+            "rows": 1993,
+            "polybyte": 79853,
+            "bpe": 188216,
+            "wordpiece": 188584,
+            "marked": 82220,
+            "phrase": 88308
+          },
+          "ta": {
+            "hybrid": 83560,
+            "rows": 1993,
+            "polybyte": 83994,
+            "bpe": 233613,
+            "wordpiece": 233769,
+            "marked": 87711,
+            "phrase": 91740
+          },
+          "te": {
+            "hybrid": 82282,
+            "rows": 1993,
+            "polybyte": 82265,
+            "bpe": 184589,
+            "wordpiece": 184748,
+            "marked": 85013,
+            "phrase": 90664
+          }
+        },
+        "xlsum": {
+          "en": {
+            "hybrid": 27807,
+            "rows": 800,
+            "polybyte": 28942,
+            "bpe": 26858,
+            "wordpiece": 27268,
+            "marked": 29250,
+            "phrase": 28213
+          },
+          "hi": {
+            "hybrid": 32882,
+            "rows": 800,
+            "polybyte": 34013,
+            "bpe": 72522,
+            "wordpiece": 72527,
+            "marked": 34579,
+            "phrase": 34841
+          },
+          "ar": {
+            "hybrid": 36218,
+            "rows": 800,
+            "polybyte": 36419,
+            "bpe": 34135,
+            "wordpiece": 34565,
+            "marked": 37285,
+            "phrase": 37120
+          },
+          "zh": {
+            "hybrid": 35919,
+            "rows": 800,
+            "polybyte": 35851,
+            "bpe": 33100,
+            "wordpiece": 35151,
+            "marked": 35557,
+            "phrase": 34771
+          },
+          "es": {
+            "hybrid": 36777,
+            "rows": 800,
+            "polybyte": 39217,
+            "bpe": 36455,
+            "wordpiece": 36766,
+            "marked": 39520,
+            "phrase": 36470
+          },
+          "ja": {
+            "hybrid": 47960,
+            "rows": 800,
+            "polybyte": 49833,
+            "bpe": 46473,
+            "wordpiece": 49379,
+            "marked": 50032,
+            "phrase": 47242
+          },
+          "bn": {
+            "hybrid": 35506,
+            "rows": 800,
+            "polybyte": 34970,
+            "bpe": 85978,
+            "wordpiece": 86093,
+            "marked": 35306,
+            "phrase": 37972
+          },
+          "mr": {
+            "hybrid": 40085,
+            "rows": 800,
+            "polybyte": 40540,
+            "bpe": 97412,
+            "wordpiece": 97540,
+            "marked": 41664,
+            "phrase": 44460
+          },
+          "ta": {
+            "hybrid": 37875,
+            "rows": 800,
+            "polybyte": 38011,
+            "bpe": 109949,
+            "wordpiece": 110021,
+            "marked": 39545,
+            "phrase": 42034
+          },
+          "te": {
+            "hybrid": 40853,
+            "rows": 800,
+            "polybyte": 41472,
+            "bpe": 94517,
+            "wordpiece": 94682,
+            "marked": 42260,
+            "phrase": 44467
+          }
+        }
+      },
+      "65536": {
+        "ntrex": {
+          "en": {
+            "hybrid": 61671,
+            "rows": 1993,
+            "polybyte": 64665,
+            "bpe": 61255,
+            "wordpiece": 61683,
+            "marked": 65285,
+            "phrase": 62003
+          },
+          "hi": {
+            "hybrid": 70854,
+            "rows": 1993,
+            "polybyte": 77823,
+            "bpe": 171731,
+            "wordpiece": 171830,
+            "marked": 78657,
+            "phrase": 75449
+          },
+          "ar": {
+            "hybrid": 67694,
+            "rows": 1993,
+            "polybyte": 69724,
+            "bpe": 67542,
+            "wordpiece": 68351,
+            "marked": 71499,
+            "phrase": 70238
+          },
+          "zh": {
+            "hybrid": 61587,
+            "rows": 1993,
+            "polybyte": 62556,
+            "bpe": 59044,
+            "wordpiece": 61561,
+            "marked": 63102,
+            "phrase": 61556
+          },
+          "es": {
+            "hybrid": 71736,
+            "rows": 1993,
+            "polybyte": 76643,
+            "bpe": 72205,
+            "wordpiece": 72727,
+            "marked": 77216,
+            "phrase": 70186
+          },
+          "ja": {
+            "hybrid": 59895,
+            "rows": 1993,
+            "polybyte": 62058,
+            "bpe": 58992,
+            "wordpiece": 62107,
+            "marked": 63598,
+            "phrase": 60891
+          },
+          "bn": {
+            "hybrid": 75804,
+            "rows": 1993,
+            "polybyte": 76590,
+            "bpe": 177542,
+            "wordpiece": 177776,
+            "marked": 74679,
+            "phrase": 78893
+          },
+          "mr": {
+            "hybrid": 69852,
+            "rows": 1993,
+            "polybyte": 70668,
+            "bpe": 186699,
+            "wordpiece": 186910,
+            "marked": 72326,
+            "phrase": 77761
+          },
+          "ta": {
+            "hybrid": 73161,
+            "rows": 1993,
+            "polybyte": 73738,
+            "bpe": 232456,
+            "wordpiece": 232588,
+            "marked": 76386,
+            "phrase": 81067
+          },
+          "te": {
+            "hybrid": 71398,
+            "rows": 1993,
+            "polybyte": 71604,
+            "bpe": 183405,
+            "wordpiece": 183534,
+            "marked": 73117,
+            "phrase": 79688
+          }
+        },
+        "xlsum": {
+          "en": {
+            "hybrid": 24405,
+            "rows": 800,
+            "polybyte": 25333,
+            "bpe": 24096,
+            "wordpiece": 24251,
+            "marked": 25688,
+            "phrase": 24374
+          },
+          "hi": {
+            "hybrid": 28645,
+            "rows": 800,
+            "polybyte": 30546,
+            "bpe": 71895,
+            "wordpiece": 71939,
+            "marked": 30736,
+            "phrase": 30327
+          },
+          "ar": {
+            "hybrid": 30996,
+            "rows": 800,
+            "polybyte": 31690,
+            "bpe": 29629,
+            "wordpiece": 29942,
+            "marked": 32438,
+            "phrase": 31991
+          },
+          "zh": {
+            "hybrid": 31085,
+            "rows": 800,
+            "polybyte": 31621,
+            "bpe": 29840,
+            "wordpiece": 31297,
+            "marked": 31870,
+            "phrase": 30916
+          },
+          "es": {
+            "hybrid": 32450,
+            "rows": 800,
+            "polybyte": 34553,
+            "bpe": 32506,
+            "wordpiece": 32730,
+            "marked": 34730,
+            "phrase": 31563
+          },
+          "ja": {
+            "hybrid": 41552,
+            "rows": 800,
+            "polybyte": 43936,
+            "bpe": 40949,
+            "wordpiece": 43262,
+            "marked": 44296,
+            "phrase": 41529
+          },
+          "bn": {
+            "hybrid": 30174,
+            "rows": 800,
+            "polybyte": 29795,
+            "bpe": 85293,
+            "wordpiece": 85367,
+            "marked": 30212,
+            "phrase": 32893
+          },
+          "mr": {
+            "hybrid": 34601,
+            "rows": 800,
+            "polybyte": 35649,
+            "bpe": 96705,
+            "wordpiece": 96778,
+            "marked": 36222,
+            "phrase": 38856
+          },
+          "ta": {
+            "hybrid": 32591,
+            "rows": 800,
+            "polybyte": 32725,
+            "bpe": 109358,
+            "wordpiece": 109440,
+            "marked": 33726,
+            "phrase": 36893
+          },
+          "te": {
+            "hybrid": 35060,
+            "rows": 800,
+            "polybyte": 35460,
+            "bpe": 93921,
+            "wordpiece": 94020,
+            "marked": 36137,
+            "phrase": 38782
+          }
+        }
+      }
+    }
+  },
+  "groups": {
+    "Original six": [
+      "en",
+      "hi",
+      "ar",
+      "zh",
+      "es",
+      "ja"
+    ],
+    "Indic": [
+      "hi",
+      "bn",
+      "mr",
+      "ta",
+      "te"
+    ]
+  },
+  "ci": {
+    "8192": {
+      "Original six": {
+        "polybyte": [
+          1.102724544709454,
+          1.279646503386791
+        ],
+        "bpe": [
+          1.042096750655775,
+          1.309006223706831
+        ],
+        "wordpiece": [
+          4.839155125845221,
+          5.087674622503601
+        ],
+        "marked": [
+          0.7246089266878771,
+          0.9367377227150965
+        ],
+        "phrase": [
+          -0.9840831954904994,
+          -0.7802978535021811
+        ]
+      },
+      "Indic": {
+        "polybyte": [
+          0.20287193482196011,
+          0.40738108423696406
+        ],
+        "bpe": [
+          44.136506710040834,
+          44.39166296853352
+        ],
+        "wordpiece": [
+          44.49652256671408,
+          44.74299945906661
+        ],
+        "marked": [
+          1.331375852164466,
+          1.5850402507756927
+        ],
+        "phrase": [
+          3.417007916180841,
+          3.6561909932132073
+        ]
+      }
+    },
+    "16384": {
+      "Original six": {
+        "polybyte": [
+          2.0918471767989506,
+          2.2987484798500795
+        ],
+        "bpe": [
+          3.3287036620667507,
+          3.6219802637995984
+        ],
+        "wordpiece": [
+          6.6711330265009785,
+          6.932406328238073
+        ],
+        "marked": [
+          2.5070454565644664,
+          2.735814797025045
+        ],
+        "phrase": [
+          -0.21057311612870092,
+          0.0031162018515768523
+        ]
+      },
+      "Indic": {
+        "polybyte": [
+          0.7494440069922399,
+          0.9805754184545941
+        ],
+        "bpe": [
+          51.62797877692108,
+          51.91650752266561
+        ],
+        "wordpiece": [
+          51.79472784221785,
+          52.07881179635355
+        ],
+        "marked": [
+          2.3933846270674866,
+          2.656009235160897
+        ],
+        "phrase": [
+          5.972658843887065,
+          6.210708202282389
+        ]
+      }
+    },
+    "32768": {
+      "Original six": {
+        "polybyte": [
+          3.360908237651531,
+          3.592544913563899
+        ],
+        "bpe": [
+          5.828118000005386,
+          6.13141179599933
+        ],
+        "wordpiece": [
+          8.394457570749685,
+          8.686474346539674
+        ],
+        "marked": [
+          4.165660330651892,
+          4.3971553069261695
+        ],
+        "phrase": [
+          0.6433598265998374,
+          0.8524188024631022
+        ]
+      },
+      "Indic": {
+        "polybyte": [
+          1.057041172748049,
+          1.3093493829610103
+        ],
+        "bpe": [
+          57.965404578723906,
+          58.26735768498413
+        ],
+        "wordpiece": [
+          58.02261980993042,
+          58.322596074091386
+        ],
+        "marked": [
+          2.9578636136437275,
+          3.223929183893121
+        ],
+        "phrase": [
+          7.676660471778621,
+          7.928074966411928
+        ]
+      }
+    },
+    "65536": {
+      "Original six": {
+        "polybyte": [
+          4.520732756331758,
+          4.767489494269764
+        ],
+        "bpe": [
+          8.560604141597151,
+          8.87718091074878
+        ],
+        "wordpiece": [
+          10.584757268266163,
+          10.889032189623222
+        ],
+        "marked": [
+          5.708794602843117,
+          5.9614594640060625
+        ],
+        "phrase": [
+          0.9273393491113422,
+          1.1471025869603508
+        ]
+      },
+      "Indic": {
+        "polybyte": [
+          2.2980437697902634,
+          2.5564957348779016
+        ],
+        "bpe": [
+          63.32767021730184,
+          63.63755061997449
+        ],
+        "wordpiece": [
+          63.37166953806345,
+          63.6764000895669
+        ],
+        "marked": [
+          3.6003191474468195,
+          3.881547196220634
+        ],
+        "phrase": [
+          8.64589596846322,
+          8.923526482168155
+        ]
+      }
+    }
+  }
+}

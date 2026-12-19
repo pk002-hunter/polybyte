@@ -2,6 +2,12 @@
 
 A standalone Python tokenizer and a reproducible experiment on multilingual text. Polybyte keeps combining marks with letters, learns a byte vocabulary with Hugging Face Tokenizers, then uses a trie and dynamic programming to find a shortest segmentation within each text chunk. It preserves whitespace, casing and Unicode. IDs belong to the specific trained model.
 
+## Cross-word learning with GPU pruning
+
+[Interactive dashboard](dashboard/index.html) · [Study and reproduction](HYBRID.md) · [Per-size results](hybrid/REPORT.md)
+
+The 65,536-ID hybrid saved 8.72% vs BPE and 10.73% vs byte WordPiece across the original six languages. On five Indic languages it saved 3.74% vs Unicode-aware BPE. Both 15% targets remain open.
+
 ## One million sentences on ten languages
 
 [CUDA vocabulary training](SCALE.md) and [all four vocabulary sizes](scale/REPORT.md). Polybyte exceeded the 15% target for the five Indic languages against the two standard byte baselines, and missed it for the original six languages. The mark-aware control accounts for most of the Indic savings.

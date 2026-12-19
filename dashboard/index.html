@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Polybyte · Tokenization benchmark</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap nav">
+<div class="brand"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M3 13 22 2l19 11-19 11z"/><path d="m3 22 6-3 13 7 13-7 6 3-19 11z"/><path d="m3 31 6-3 13 7 13-7 6 3-19 11z"/></svg>Polybyte</div>
+<span class="navtag">Tokenization benchmark</span>
+<button id="save">Export CSV ↓</button>
+</div></header>
+<main class="wrap">
+<div class="intro"><div><div class="eyebrow">Experiment 05 &nbsp; / &nbsp; Cross-word learning + CUDA pruning</div>
+<h1>How many tokens did we save?</h1>
+<p>One million training sentences · 10 languages · 4 vocabulary sizes</p></div>
+<label>Evaluation split<select id="split"><option value="fresh">Fresh · FLORES + XL-Sum</option><option value="repeat">Previous · NTREX + XL-Sum</option></select></label></div>
+<div class="controls">
+<div><span class="caption">Language group</span><div class="switch" id="groups" role="group" aria-label="Language group"></div></div>
+<label>Compare hybrid against<select id="ref">
+<option value="bpe">Byte BPE</option><option value="wordpiece">Byte WordPiece</option><option value="marked">Unicode-aware BPE</option><option value="phrase">Cross-word BPE</option><option value="polybyte">Previous GPU model</option></select></label>
+<div><span class="caption">Vocabulary size</span><div class="switch" role="group" aria-label="Vocabulary size" id="sizes"></div></div>
+</div>
+<section class="hero" aria-label="Benchmark summary">
+<div class="measure" aria-live="polite"><div id="title"></div><strong id="value"></strong><div id="interval"></div><div id="gap"></div></div>
+<div class="trend"><div class="trendhead"><b>Reduction by vocabulary size</b><span>15% target</span></div><div id="plot"></div></div>
+</section>
+<div class="grid">
+<section class="card"><div class="cardhead"><h2>Language breakdown</h2><small id="selected"></small></div>
+<p id="direction">Positive means fewer tokens. Negative means more.</p>
+<div id="bars"></div></section>
+<section class="card"><h2>Target check</h2><p id="rule"></p><div id="checks"></div>
+<div class="aside" id="insight"></div></section>
+</div>
+<section class="card detail"><h2>Token counts</h2><p id="scope"></p>
+<div id="table"></div></section>
+<details class="card"><summary>How to read the results</summary>
+<p>Each percentage compares the hybrid model with the selected reference at the same vocabulary size. For each language and dataset, we calculate 100 × (1 − hybrid tokens / reference tokens). Each language and each dataset counts equally. Pooling the counts in the table gives a different weighting.</p>
+<p>English, Hindi, Arabic, Chinese, Spanish and Japanese form the original six. Hindi also appears in the Indic group with Bengali, Marathi, Tamil and Telugu. Their averages are reported separately.</p>
+<p>All models use the same training data and byte fallback. The hybrid learns pieces across word boundaries and uses a GTX 1650 to count their use under shortest-path segmentation. The Unicode-aware control keeps combining marks with letters. A smaller token count does not measure language model quality.</p>
+<p>Fresh splits use FLORES-200 dev and XL-Sum validation. Previous splits use NTREX-128 and XL-Sum test. The fresh intervals come from 2,000 paired bootstrap draws, resampling aligned translations together. Intervals do not account for vocabulary selection or retraining.</p>
+</details>
+<footer>Polybyte &nbsp; / &nbsp; Local research dashboard <span>UTF-8 · Lossless reconstruction</span></footer>
+</main>
+<script src="results.js"></script><script src="app.js"></script>
+</body></html>

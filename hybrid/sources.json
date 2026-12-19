@@ -1,0 +1,89 @@
+{
+  "sources": {
+    "dev-en": {
+      "url": "https://huggingface.co/datasets/DGME/FLORES-200/resolve/8a8758a392e429432f6e95fcac1445550a4d3ccd/dev/eng_Latn.dev",
+      "sha256": "51a25f527fd81f428b6933d85a2f5e5544af92aa82042c7fbf0c4120327fba0a"
+    },
+    "val-en": {
+      "url": "https://huggingface.co/datasets/csebuetnlp/xlsum/resolve/ab04842511fc357feae53281fd104aa3c36dff07/english/validation/0000.parquet",
+      "sha256": "64b6c5417d70ff00e5620a033320188e4645a9fd30777c5cfad79d316b8c2e50"
+    },
+    "dev-hi": {
+      "url": "https://huggingface.co/datasets/DGME/FLORES-200/resolve/8a8758a392e429432f6e95fcac1445550a4d3ccd/dev/hin_Deva.dev",
+      "sha256": "639d0f659eb74c98bcb82d0946495a7041d894dcd2c20a10daac54da9a935e22"
+    },
+    "val-hi": {
+      "url": "https://huggingface.co/datasets/csebuetnlp/xlsum/resolve/ab04842511fc357feae53281fd104aa3c36dff07/hindi/validation/0000.parquet",
+      "sha256": "ff8bd8d04dc287dfb404246baed48f3333c12fc4144f2ade39ced5c9380997a1"
+    },
+    "dev-ar": {
+      "url": "https://huggingface.co/datasets/DGME/FLORES-200/resolve/8a8758a392e429432f6e95fcac1445550a4d3ccd/dev/arb_Arab.dev",
+      "sha256": "abf6f8ae0a4a93e0a6855b9a42bc5a772fa0c72d11baaa0ff1c8650bea42fd6c"
+    },
+    "val-ar": {
+      "url": "https://huggingface.co/datasets/csebuetnlp/xlsum/resolve/ab04842511fc357feae53281fd104aa3c36dff07/arabic/validation/0000.parquet",
+      "sha256": "692722080e75f9c62caca29153ea313347c8d901b5dc2813ef264c0ba18e5597"
+    },
+    "dev-zh": {
+      "url": "https://huggingface.co/datasets/DGME/FLORES-200/resolve/8a8758a392e429432f6e95fcac1445550a4d3ccd/dev/zho_Hans.dev",
+      "sha256": "ae677073476a27d6d11db642df5c18b86ca5dfcbbeefeba7d99ec93b7f5bd177"
+    },
+    "val-zh": {
+      "url": "https://huggingface.co/datasets/csebuetnlp/xlsum/resolve/ab04842511fc357feae53281fd104aa3c36dff07/chinese_simplified/validation/0000.parquet",
+      "sha256": "98beb163bbcc81b2af3d6cd46d5e792966218981f348d7d06d4f0eae3c59ea28"
+    },
+    "dev-es": {
+      "url": "https://huggingface.co/datasets/DGME/FLORES-200/resolve/8a8758a392e429432f6e95fcac1445550a4d3ccd/dev/spa_Latn.dev",
+      "sha256": "9a99ddc459542da2d980b21cc049e799172545938cb02a5e7c92ebd8234b2121"
+    },
+    "val-es": {
+      "url": "https://huggingface.co/datasets/csebuetnlp/xlsum/resolve/ab04842511fc357feae53281fd104aa3c36dff07/spanish/validation/0000.parquet",
+      "sha256": "e15ff26e1c3967d9adc4d13d2f3b802186d0c67d713acb3b2a265c901fdba864"
+    },
+    "dev-ja": {
+      "url": "https://huggingface.co/datasets/DGME/FLORES-200/resolve/8a8758a392e429432f6e95fcac1445550a4d3ccd/dev/jpn_Jpan.dev",
+      "sha256": "17a422e2729f2eaecf7bf98aea70e3e72b8cac8acd72547d6ec1ada07ff92f4f"
+    },
+    "val-ja": {
+      "url": "https://huggingface.co/datasets/csebuetnlp/xlsum/resolve/ab04842511fc357feae53281fd104aa3c36dff07/japanese/validation/0000.parquet",
+      "sha256": "d33895913e9d767de2a180cc98dbed6e41378abb096c877c025e261282553ab2"
+    },
+    "dev-bn": {
+      "url": "https://huggingface.co/datasets/DGME/FLORES-200/resolve/8a8758a392e429432f6e95fcac1445550a4d3ccd/dev/ben_Beng.dev",
+      "sha256": "aee7fe16ec08ee5997a1aeb85e6bba27072cbb108b193fa20ca9bfc084872f65"
+    },
+    "val-bn": {
+      "url": "https://huggingface.co/datasets/csebuetnlp/xlsum/resolve/ab04842511fc357feae53281fd104aa3c36dff07/bengali/validation/0000.parquet",
+      "sha256": "a8734304e6764cc5bd9f3f3bc5cefd479b8c8b529456468e9e908b01f543b72a"
+    },
+    "dev-mr": {
+      "url": "https://huggingface.co/datasets/DGME/FLORES-200/resolve/8a8758a392e429432f6e95fcac1445550a4d3ccd/dev/mar_Deva.dev",
+      "sha256": "8bb0e07c3c252ba6cb01c86a7ded5683ea352fca0c72bb70d9a4ba7ae45eba59"
+    },
+    "val-mr": {
+      "url": "https://huggingface.co/datasets/csebuetnlp/xlsum/resolve/ab04842511fc357feae53281fd104aa3c36dff07/marathi/validation/0000.parquet",
+      "sha256": "425ba91096091f5e7c61161da33333508fcfdbdc9517fe7192f8309c7083db9c"
+    },
+    "dev-ta": {
+      "url": "https://huggingface.co/datasets/DGME/FLORES-200/resolve/8a8758a392e429432f6e95fcac1445550a4d3ccd/dev/tam_Taml.dev",
+      "sha256": "d3dd7b2de41f1e465aa6ec90e473bb0359fca968b66b7c9c271f251d9ffda48f"
+    },
+    "val-ta": {
+      "url": "https://huggingface.co/datasets/csebuetnlp/xlsum/resolve/ab04842511fc357feae53281fd104aa3c36dff07/tamil/validation/0000.parquet",
+      "sha256": "370912e9f4f11e83b047938fac3475e343de1bae6ed562121f6e71ddfb01c0a4"
+    },
+    "dev-te": {
+      "url": "https://huggingface.co/datasets/DGME/FLORES-200/resolve/8a8758a392e429432f6e95fcac1445550a4d3ccd/dev/tel_Telu.dev",
+      "sha256": "40024058eed171da4519636d391c751778dab53a1f2448c1bb96c38d3c3c31bd"
+    },
+    "val-te": {
+      "url": "https://huggingface.co/datasets/csebuetnlp/xlsum/resolve/ab04842511fc357feae53281fd104aa3c36dff07/telugu/validation/0000.parquet",
+      "sha256": "edd71d5d3a151b76245b35d29fac4c9d56fd3252da02d47197c0a3a1df3a496b"
+    }
+  },
+  "sha256": "5eba78e832d80c8bb65ad7a6481f0340e4d724f6f348103f24e4ade253773402",
+  "rows": {
+    "flores": 997,
+    "xlsum": 800
+  }
+}
