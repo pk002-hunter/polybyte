@@ -1,0 +1,29 @@
+{
+  "device": "NVIDIA GeForce GTX 1650",
+  "stages": [
+    {
+      "size": 65536,
+      "training_tokens_before_pruning": 20855104,
+      "seconds": 5.1505108999990625,
+      "sha256": "1098a50c1018c4497c410a73c744cba83ad1add3c7159dc64bf3c774246bf5fd"
+    },
+    {
+      "size": 32768,
+      "training_tokens_before_pruning": 23151403,
+      "seconds": 2.452560800000356,
+      "sha256": "d47ffaf5ce901c5cd11b0e31ed6f8466961f5d5eb80f9c28527ea596e38960f3"
+    },
+    {
+      "size": 16384,
+      "training_tokens_before_pruning": 26376482,
+      "seconds": 1.5246513000020059,
+      "sha256": "9104e17085748d8882e1a38f3ef72e5efdc64b9c474859e9a09075fc1159be2b"
+    },
+    {
+      "size": 8192,
+      "training_tokens_before_pruning": 30638630,
+      "seconds": 1.1077503000014985,
+      "sha256": "a8011185eeffb50d6d97ed6d2bd6d6370ad59c50af6aecf50f288cdcef1a3b83"
+    }
+  ]
+}
