@@ -18,7 +18,7 @@ h1{font-size:clamp(32px,4.2vw,50px);letter-spacing:-.045em;line-height:1.12;marg
 h2{font-size:21px;letter-spacing:-.55px;margin:0}
 p{margin:5px 0;color:var(--muted)}
 select{display:block;width:100%;margin-top:6px}
-.controls{display:grid;grid-template-columns:1.35fr 1fr 1fr 1.3fr;gap:18px;margin-bottom:22px}
+.controls{display:grid;grid-template-columns:1.25fr 1fr 1.15fr 1.3fr;gap:18px;margin-bottom:22px}
 .intro>div,.controls>*,.hero>*{min-width:0}
 .switch{display:flex;border:1px solid #cbd6df;border-radius:10px;background:white;padding:3px;margin-top:6px;gap:2px}
 .switch button{flex:1;border:0;min-height:36px;padding:5px 7px;white-space:nowrap;border-radius:7px}

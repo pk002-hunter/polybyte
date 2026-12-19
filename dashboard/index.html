@@ -9,20 +9,26 @@
 <body>
 <header><div class="wrap nav">
 <div class="brand"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M3 13 22 2l19 11-19 11z"/><path d="m3 22 6-3 13 7 13-7 6 3-19 11z"/><path d="m3 31 6-3 13 7 13-7 6 3-19 11z"/></svg>Polybyte</div>
-<span class="navtag">Experiments 05 &amp; 06</span>
+<span class="navtag">Experiments 05–07</span>
 <button id="save">Export CSV ↓</button>
 </div></header>
 <main class="wrap">
-<div class="intro"><div><div class="eyebrow" id="eyebrow">Experiment 06 &nbsp; / &nbsp; GPU token-savings pruning</div>
+<div class="intro"><div><div class="eyebrow" id="eyebrow">Experiment 07 &nbsp; / &nbsp; Language-balanced &amp; iterative GPU pruning</div>
 <h1>How many tokens did we save?</h1>
 <p>One million training sentences · 10 languages · 4 vocabulary sizes</p></div>
 <label>Evaluation split<select id="split">
-<option value="opus">OPUS · TED2020 + GNOME (Exp 06)</option>
-<option value="fresh">FLORES + XL-Sum (Exp 05)</option>
-<option value="repeat">NTREX + XL-Sum (Earlier)</option>
+<option value="opus">OPUS · TED2020 + GNOME (Exp 06–07)</option>
+<option value="fresh">FLORES + XL-Sum (Exp 05, 07)</option>
+<option value="repeat">NTREX + XL-Sum (Exp 05–06)</option>
 </select></label></div>
 <div class="controls">
-<div><span class="caption">Pruning method</span><div class="switch" id="models" role="group" aria-label="Pruning method"></div></div>
+<label>Pruning method<select id="model">
+<option value="iterated">Iterated savings · Exp 07</option>
+<option value="balanced">Balanced savings · Exp 07</option>
+<option value="langnorm">Lang-norm savings · Exp 07</option>
+<option value="savings">Savings pruning · Exp 06</option>
+<option value="frequency">Frequency pruning · Exp 05</option>
+</select></label>
 <div><span class="caption">Language group</span><div class="switch" id="groups" role="group" aria-label="Language group"></div></div>
 <label>Compare against<select id="ref">
 <option value="frequency">Frequency pruning (Exp 05)</option>
@@ -50,12 +56,12 @@
 <section class="card detail"><h2>Token counts</h2><p id="scope"></p>
 <div id="table"></div></section>
 <details class="card"><summary>How to read the results</summary>
-<p>Experiment 06 trains four vocabularies (8,192–65,536 IDs) on the frozen one-million-row cross-word pool using exact leave-one-out deletion losses on a GTX 1650: excluding each learned ID everywhere in a sentence and measuring the minimum token increase. Experiment 05 is the frequency-pruned control from the same pool.</p>
+<p>Experiment 07 tests three fixes on the same frozen one-million-row cross-word pool: <strong>langnorm</strong> (equal-weight per-language deletion cost normalized by baseline token count), <strong>iterated</strong> (raw deletion cost in smaller intermediate steps: 115k → 86k → 65.5k → 46k → 32.8k → 23k → 16.4k → 11.5k → 8.2k), and <strong>balanced</strong> (combining both). Experiment 06 (one-shot deletion cost) and Experiment 05 (frequency pruning) are the controls.</p>
 <p>For each language and corpus, reduction is 100 × (1 − candidate tokens / reference tokens), summed over sentences before dividing. Datasets and languages carry equal weight. Positive percentages mean fewer tokens with the selected pruning method; negative percentages mean more tokens.</p>
-<p>English, Hindi, Arabic, Chinese, Spanish and Japanese form the original six (15% goal vs both Byte BPE and Byte WordPiece). Hindi also appears in the Indic group with Bengali, Marathi, Tamil and Telugu (15% goal vs Unicode-aware BPE). Both 15% goals were missed across all tested sizes on OPUS and FLORES + XL-Sum.</p>
-<p>OPUS pairs 1,200 TED2020 and 450 GNOME lines per language (16,500 examples total) with 2,000 paired bootstrap draws. Earlier FLORES + XL-Sum and NTREX + XL-Sum counts come from re-scoring those exact splits with the savings models. Shorter encodings do not measure downstream task quality or API cost.</p>
+<p>English, Hindi, Arabic, Chinese, Spanish and Japanese form the original six (15% goal vs both Byte BPE and Byte WordPiece). Hindi also appears in the Indic group with Bengali, Marathi, Tamil and Telugu (15% goal vs Unicode-aware BPE). Both 15% goals remain unmet across all tested variants and sizes.</p>
+<p>OPUS pairs 1,200 TED2020 and 450 GNOME lines per language (16,500 examples total) with 2,000 paired bootstrap draws. FLORES + XL-Sum has 17,970 examples across 10 languages. Shorter encodings do not measure downstream task quality or API cost.</p>
 </details>
 <footer>Polybyte &nbsp; / &nbsp; Local research dashboard <span>UTF-8 · Lossless reconstruction</span></footer>
 </main>
-<script src="results.js"></script><script src="savings.js"></script><script src="app.js"></script>
+<script src="results.js"></script><script src="savings.js"></script><script src="balanced.js"></script><script src="app.js"></script>
 </body></html>

@@ -1,6 +1,7 @@
 import json
 from pathlib import Path
 
+from .balanced import RESULT as BALANCED
 from .hybrid import RESULT as HYBRID
 from .hybrid_report import paired_intervals, read
 from .savings import RESULT as SAVINGS
@@ -111,12 +112,25 @@ def build():
         encoding="utf8",
     )
 
+    balanced_summary = json.loads((BALANCED / "summary.json").read_text(encoding="utf8"))
+    balanced_training = json.loads((BALANCED / "training.json").read_text(encoding="utf8"))
+    balanced_payload = {
+        "variants": balanced_summary["variants"],
+        "totals": balanced_summary["totals"],
+        "ci": balanced_summary["ci"],
+        "training": balanced_training,
+    }
+    (folder / "balanced.js").write_text(
+        "const BALANCED=" + json.dumps(balanced_payload, separators=(",", ":")) + ";\n",
+        encoding="utf8",
+    )
+
     html = (folder / "index.html").read_text(encoding="utf8")
     html = html.replace(
         '<link rel="stylesheet" href="style.css">',
         "<style>" + (folder / "style.css").read_text(encoding="utf8") + "</style>",
     )
-    for name in ("results.js", "savings.js", "app.js"):
+    for name in ("results.js", "savings.js", "balanced.js", "app.js"):
         html = html.replace(
             f'<script src="{name}"></script>',
             "<script>" + (folder / name).read_text(encoding="utf8") + "</script>",
