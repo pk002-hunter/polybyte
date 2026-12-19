@@ -1,0 +1,74 @@
+{
+  "en_ewt-ud-train.conllu": {
+    "sha256": "a049fc40822e21593ff89ccd0a4b081443f09fae71b61f813c624aa598f6c566",
+    "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_English-EWT/r2.15/en_ewt-ud-train.conllu"
+  },
+  "en_ewt-ud-dev.conllu": {
+    "sha256": "14a82ce2c4c4648c3e7c4efc76872c85c5f4c39643fcb7f9c91a45a58157a270",
+    "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_English-EWT/r2.15/en_ewt-ud-dev.conllu"
+  },
+  "en_ewt-ud-test.conllu": {
+    "sha256": "0612e45914359e4b36d187ef2bfeaf66fc8933210925be985c5fbf6a9e311036",
+    "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_English-EWT/r2.15/en_ewt-ud-test.conllu"
+  },
+  "hi_hdtb-ud-train.conllu": {
+    "sha256": "532b682d47cdeb460bb665f1c66b2405d659153ab2f298c429f06ed45c016386",
+    "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Hindi-HDTB/r2.15/hi_hdtb-ud-train.conllu"
+  },
+  "hi_hdtb-ud-dev.conllu": {
+    "sha256": "639f0ace31dbbea778e068cb89c0beaa37d1bfc4ae645dd2cb701747253ab951",
+    "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Hindi-HDTB/r2.15/hi_hdtb-ud-dev.conllu"
+  },
+  "hi_hdtb-ud-test.conllu": {
+    "sha256": "ad5c21d8774847a3a0f5f4c1b85313222f8e5dda8874d6fde6880f9f46b02975",
+    "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Hindi-HDTB/r2.15/hi_hdtb-ud-test.conllu"
+  },
+  "ar_padt-ud-train.conllu": {
+    "sha256": "f17d622ec46e34d0839551dbe1ec879eaa48d168f3c06e566674c34462d0fe61",
+    "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Arabic-PADT/r2.15/ar_padt-ud-train.conllu"
+  },
+  "ar_padt-ud-dev.conllu": {
+    "sha256": "a34af4929e8fc483d0ac6b35e0f842472fe0395a69c981cf543fe4d1d0842a4d",
+    "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Arabic-PADT/r2.15/ar_padt-ud-dev.conllu"
+  },
+  "ar_padt-ud-test.conllu": {
+    "sha256": "aeb58c1597411fa746c946d6d16b30b7a6bce442a5b73f4f27c11d26589ceaf4",
+    "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Arabic-PADT/r2.15/ar_padt-ud-test.conllu"
+  },
+  "zh_gsd-ud-train.conllu": {
+    "sha256": "4d1c91109b90deb44037387b67337683f3dd8372dd6e2e09a63eaceccfea6a7e",
+    "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Chinese-GSD/r2.15/zh_gsd-ud-train.conllu"
+  },
+  "zh_gsd-ud-dev.conllu": {
+    "sha256": "c47229001ede78b41a3304570689aedc841d3e5465082e19f418ecb29418733d",
+    "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Chinese-GSD/r2.15/zh_gsd-ud-dev.conllu"
+  },
+  "zh_gsd-ud-test.conllu": {
+    "sha256": "b4984c1d8434c866c3b4e32906c941db274942ed0cde6af783939cfbeca68c99",
+    "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Chinese-GSD/r2.15/zh_gsd-ud-test.conllu"
+  },
+  "es_ancora-ud-train.conllu": {
+    "sha256": "e0d6b9d48da565000f774ce013ddd93db59a615e96a281853248f009f111a01e",
+    "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Spanish-AnCora/r2.15/es_ancora-ud-train.conllu"
+  },
+  "es_ancora-ud-dev.conllu": {
+    "sha256": "e257745f4c339be53d5158867a28a2bfbcb98d890db86faa324e5f45f0284afc",
+    "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Spanish-AnCora/r2.15/es_ancora-ud-dev.conllu"
+  },
+  "es_ancora-ud-test.conllu": {
+    "sha256": "2a24316503a56e171f07b38cf2ec13c22e3b62a337c6dbf2d9d1a54ada2b012b",
+    "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Spanish-AnCora/r2.15/es_ancora-ud-test.conllu"
+  },
+  "ja_gsd-ud-train.conllu": {
+    "sha256": "7a64ebfde23f48c334157682ad9bdbbd2d12b3a95d5976dff24788a38b90f734",
+    "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Japanese-GSD/r2.15/ja_gsd-ud-train.conllu"
+  },
+  "ja_gsd-ud-dev.conllu": {
+    "sha256": "1d53dd829cbb5ee1604746b2b2cf282ecf0922e6028dc95f9d19b0634c9625e2",
+    "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Japanese-GSD/r2.15/ja_gsd-ud-dev.conllu"
+  },
+  "ja_gsd-ud-test.conllu": {
+    "sha256": "980d24fb9b245880454c088938b8417c13066b169b4f9246a060e2ef8be0c2ac",
+    "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Japanese-GSD/r2.15/ja_gsd-ud-test.conllu"
+  }
+}

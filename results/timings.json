@@ -1,0 +1,18 @@
+{
+  "bpe": {
+    "active_ids": 7880,
+    "seconds": 0.7685652000000118
+  },
+  "wordpiece": {
+    "active_ids": 7724,
+    "seconds": 0.831414100000984
+  },
+  "marked": {
+    "active_ids": 7925,
+    "seconds": 0.6766772000009951
+  },
+  "dp2": {
+    "active_ids": 7960,
+    "seconds": 1.1083532000011473
+  }
+}
