@@ -1,0 +1,103 @@
+{
+  "train": "1d88ca000a23eb97a93617bf60c0a777dd1328c716c312827275218913fb88c2",
+  "test": "53533c23a1fb8849b6a35ebcd4875513ed923d132196e311b7908a81838cc0f1",
+  "per_language": 100000,
+  "test_rows": {
+    "ntrex": 1993,
+    "xlsum": 800
+  },
+  "sources": {
+    "nt-en": {
+      "url": "https://raw.githubusercontent.com/MicrosoftTranslator/NTREX/468c6b69c7f6a75d31d4743d9daba2af566cc18d/NTREX-128/newstest2019-src.eng.txt",
+      "sha256": "389e8f5796c66db4f646dfad33e1ec622d74767af5ef112b42a1f2cd814df3cc"
+    },
+    "xl-en": {
+      "url": "https://huggingface.co/datasets/csebuetnlp/xlsum/resolve/ab04842511fc357feae53281fd104aa3c36dff07/english/test/0000.parquet",
+      "sha256": "eb4e684461594f8245d4e842579ad62c4e543d031270ee113bbff4624b6f9f1d"
+    },
+    "nt-hi": {
+      "url": "https://raw.githubusercontent.com/MicrosoftTranslator/NTREX/468c6b69c7f6a75d31d4743d9daba2af566cc18d/NTREX-128/newstest2019-ref.hin.txt",
+      "sha256": "10d612b3960dc1f90d297aff7e3c6d39e6eb7221b912cef0c053d9f510e41bbc"
+    },
+    "xl-hi": {
+      "url": "https://huggingface.co/datasets/csebuetnlp/xlsum/resolve/ab04842511fc357feae53281fd104aa3c36dff07/hindi/test/0000.parquet",
+      "sha256": "53a3f02c061617bffa49e1ec9c025aef24cb93824d92dbf7db774057b2d6d67a"
+    },
+    "nt-ar": {
+      "url": "https://raw.githubusercontent.com/MicrosoftTranslator/NTREX/468c6b69c7f6a75d31d4743d9daba2af566cc18d/NTREX-128/newstest2019-ref.arb.txt",
+      "sha256": "d271c8645933421f760eba8ed8cc1ceaaa052f917d9c2839b8abb27e0ded71e6"
+    },
+    "xl-ar": {
+      "url": "https://huggingface.co/datasets/csebuetnlp/xlsum/resolve/ab04842511fc357feae53281fd104aa3c36dff07/arabic/test/0000.parquet",
+      "sha256": "1fb4959cf8a3d59e1d34c50683f196c193cb762d1005bf19fa155b8b0725f543"
+    },
+    "nt-zh": {
+      "url": "https://raw.githubusercontent.com/MicrosoftTranslator/NTREX/468c6b69c7f6a75d31d4743d9daba2af566cc18d/NTREX-128/newstest2019-ref.zho-CN.txt",
+      "sha256": "8bcd6f0868d33f26c8da12f55a82f66088a7b60a5f7b0b1a99dcec51daa8054a"
+    },
+    "xl-zh": {
+      "url": "https://huggingface.co/datasets/csebuetnlp/xlsum/resolve/ab04842511fc357feae53281fd104aa3c36dff07/chinese_simplified/test/0000.parquet",
+      "sha256": "fd9a616c842dcc7c66a90050989c19ab83243604f1d7a70f28963a4910f8d18b"
+    },
+    "nt-es": {
+      "url": "https://raw.githubusercontent.com/MicrosoftTranslator/NTREX/468c6b69c7f6a75d31d4743d9daba2af566cc18d/NTREX-128/newstest2019-ref.spa.txt",
+      "sha256": "1f3f0d2df95dbe000e46af9b281e5df84c5191c65f7d366cc41476fb336e5d0f"
+    },
+    "xl-es": {
+      "url": "https://huggingface.co/datasets/csebuetnlp/xlsum/resolve/ab04842511fc357feae53281fd104aa3c36dff07/spanish/test/0000.parquet",
+      "sha256": "8cdc186e99e53f39aec3789464f9bffddd6e2ccab908da6157eeda5312c876cb"
+    },
+    "nt-ja": {
+      "url": "https://raw.githubusercontent.com/MicrosoftTranslator/NTREX/468c6b69c7f6a75d31d4743d9daba2af566cc18d/NTREX-128/newstest2019-ref.jpn.txt",
+      "sha256": "4debd275d04414b71c95bad5f68e7275174e32a4ed33ece1b9a43a227aea2fca"
+    },
+    "xl-ja": {
+      "url": "https://huggingface.co/datasets/csebuetnlp/xlsum/resolve/ab04842511fc357feae53281fd104aa3c36dff07/japanese/test/0000.parquet",
+      "sha256": "e66697ce629b9345d4b1ac3378b0c5cbc689176fe1867af6bcf99790a57a5a60"
+    },
+    "nt-bn": {
+      "url": "https://raw.githubusercontent.com/MicrosoftTranslator/NTREX/468c6b69c7f6a75d31d4743d9daba2af566cc18d/NTREX-128/newstest2019-ref.ben.txt",
+      "sha256": "7fae73a2d1d24fdcb47f68a0691253cda05fa55c5ca944bc3cdf8eb2945825f1"
+    },
+    "xl-bn": {
+      "url": "https://huggingface.co/datasets/csebuetnlp/xlsum/resolve/ab04842511fc357feae53281fd104aa3c36dff07/bengali/test/0000.parquet",
+      "sha256": "f97da2f8a61bebe5e58d84e5ee6f7664d62ae86b003389ecca9f45bea622641b"
+    },
+    "nt-mr": {
+      "url": "https://raw.githubusercontent.com/MicrosoftTranslator/NTREX/468c6b69c7f6a75d31d4743d9daba2af566cc18d/NTREX-128/newstest2019-ref.mar.txt",
+      "sha256": "a72aaecd670f18b045bb3704c41277faea665ecaaf8af6932a8c3ea51ae5ac7b"
+    },
+    "xl-mr": {
+      "url": "https://huggingface.co/datasets/csebuetnlp/xlsum/resolve/ab04842511fc357feae53281fd104aa3c36dff07/marathi/test/0000.parquet",
+      "sha256": "66c96c5a964602bc5c94fdec50104e23d28eeb6b4ed44204a784da6dbd1638f4"
+    },
+    "nt-ta": {
+      "url": "https://raw.githubusercontent.com/MicrosoftTranslator/NTREX/468c6b69c7f6a75d31d4743d9daba2af566cc18d/NTREX-128/newstest2019-ref.tam.txt",
+      "sha256": "dbc64d8191738c0bad1b6ee0e4357edfa18a02dedd15cb523ae4c9205dce55eb"
+    },
+    "xl-ta": {
+      "url": "https://huggingface.co/datasets/csebuetnlp/xlsum/resolve/ab04842511fc357feae53281fd104aa3c36dff07/tamil/test/0000.parquet",
+      "sha256": "e2ae1e55ac571e4ddcb9ef9f94a612b0ebae6c3d9584d64bc6bba4a84cd2fbf6"
+    },
+    "nt-te": {
+      "url": "https://raw.githubusercontent.com/MicrosoftTranslator/NTREX/468c6b69c7f6a75d31d4743d9daba2af566cc18d/NTREX-128/newstest2019-ref.tel.txt",
+      "sha256": "c719e216f47b4497c6afa3c1af8819e0c45c07dd87500b0ed327b7ebcc06d1bc"
+    },
+    "xl-te": {
+      "url": "https://huggingface.co/datasets/csebuetnlp/xlsum/resolve/ab04842511fc357feae53281fd104aa3c36dff07/telugu/test/0000.parquet",
+      "sha256": "ce6b4debb730bcdd71663da6be0bdf7bcffd5a62dec2cc10ee43ee24a16c78ef"
+    }
+  },
+  "wiki_prefix": {
+    "en": "e697f097ae17f90b9af1aaad7f1a1023e66a0b164b9edc4a6435f610a99f6e42",
+    "hi": "3fc1b744f561a54f18cbfcb17db76a796c3eaaf8578f559110d06eef780a6d6e",
+    "ar": "49408858cfeaee614a157cbd750ba826c4fa04de5fb113d968ecd56a1b360d18",
+    "zh": "1e009210d2366b4f86f97cf84efe925ce121b0a79e4d55081d60d58725452814",
+    "es": "233579c77b159127493a1d7d6cd45a69557670c2ba8e3bd4dd0454160f2d82ef",
+    "ja": "6659d03f97617d172ef759e747157ee7564cf4fa7d766c52711514613422f25c",
+    "bn": "6899e9e1e8730694ece8c2e6ddfe7a20bb6025b32723bee522ed18077e10a496",
+    "mr": "e6cdcdf3e22c49190ce460a89f0d1511aa06415d8086f4e1399cb15202589ad9",
+    "ta": "267cd77f34331f870172b4b88128765f21b6b59943adcc54e654399186b55c4f",
+    "te": "3299973ce0b1f8594ae3ccb879a6697b0102f018545bab926097362647433e64"
+  }
+}
